@@ -601,6 +601,61 @@
       *,*::before,*::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
       #stardust { display: none; }
     }
+  
+    /* Ajustes de contraste, navegação e foco visual em telas pequenas. */
+    [data-theme="lufa-lufa"] { --accent-soft: #8c5808; }
+    .house-heading h3 { margin-bottom: 0; }
+    .profile--lufa .house-sigil { outline: 1px solid color-mix(in srgb, var(--lufa-gold) 48%, transparent); }
+    .profile--sonserina .house-sigil { outline: 1px solid color-mix(in srgb, var(--serpent-silver) 56%, transparent); }
+    .letter-aside-seal .chapter-kicker { color: var(--muted); }
+    .memory-caption-text { cursor: text; }
+    .memory-frame, .portrait-button, .truth-card, .wax-seal, .btn, .theme-switch button {
+      -webkit-tap-highlight-color: transparent;
+    }
+    @media (max-width: 720px) {
+      .site-header .header-inner {
+        display: grid;
+        grid-template-columns: minmax(0,1fr) auto;
+        grid-template-areas: "brand theme" "nav nav";
+        align-items: center;
+        justify-content: initial;
+        gap: 6px 10px;
+        min-height: 0;
+        padding: 10px 0;
+      }
+      .brand {
+        grid-area: brand;
+        min-width: 0;
+        white-space: normal;
+        font-size: 12px;
+        line-height: 1.25;
+      }
+      .brand small { font-size: 8px; letter-spacing: .12em; }
+      .theme-switch { grid-area: theme; }
+      .theme-switch button { min-height: 44px; padding: 0 10px; font-size: 9px; }
+      .main-nav {
+        grid-area: nav;
+        order: initial;
+        width: 100%;
+        min-height: 44px;
+        justify-content: space-between;
+        gap: 16px;
+        overflow-x: auto;
+        padding: 0;
+        scrollbar-width: none;
+      }
+      .main-nav::-webkit-scrollbar { display: none; }
+      .main-nav a { min-height: 44px; flex: 0 0 auto; font-size: 9px; }
+      html { scroll-padding-top: 132px; }
+      section { scroll-margin-top: 132px; }
+    }
+    @media (max-width: 380px) {
+      .brand { font-size: 11px; }
+      .theme-switch button { min-height: 44px; padding: 0 8px; font-size: 8px; }
+      html { scroll-padding-top: 132px; }
+      section { scroll-margin-top: 132px; }
+    }
+
   </style>
 </head>
 <body>
@@ -793,7 +848,7 @@
   </div>
 
   <input class="hidden-input" type="file" id="image-picker" accept="image/png,image/jpeg,image/webp">
-  <div class="spell-curtain" id="spell-curtain" aria-hidden="true">
+  <div class="spell-curtain" id="spell-curtain" role="status" aria-live="polite" aria-hidden="true">
     <div>
       <svg class="spell-map" viewBox="0 0 600 260" aria-hidden="true">
         <path d="M54 205C90 160 65 120 110 90s60-4 75-40 55-26 75 5 5 52 45 60 55-22 82-7 18 51 52 55 60-13 101-48"/>
@@ -1160,6 +1215,8 @@
               copyChildren(child, target);
             } else {
               const paragraph = document.createElement("p");
+              if (child.classList.contains("letter-greeting")) paragraph.className = "letter-greeting";
+              if (child.classList.contains("letter-signoff")) paragraph.className = "letter-signoff";
               copyChildren(child, paragraph);
               target.appendChild(paragraph);
             }
@@ -1168,9 +1225,7 @@
           if (tag === "EM" || tag === "I" || tag === "STRONG" || tag === "B" || tag === "SPAN") {
             const safeTag = tag === "I" ? "em" : (tag === "B" ? "strong" : tag.toLowerCase());
             const safeElement = document.createElement(safeTag);
-            if (tag === "SPAN" && child.classList.contains("signature")) {
-              safeElement.className = "signature";
-            }
+            if (tag === "SPAN" && child.classList.contains("signature")) safeElement.className = "signature";
             copyChildren(child, safeElement);
             target.appendChild(safeElement);
             return;
@@ -1321,12 +1376,17 @@
         frameId = 0;
       }
       resizeCanvas();
-      const observer = new IntersectionObserver(function (entries) {
-        inView = entries[0].isIntersecting;
-        if (inView) startAnimation();
-        else stopAnimation();
-      }, { threshold: 0.02 });
-      observer.observe(canvas);
+      if ("IntersectionObserver" in window) {
+        const observer = new IntersectionObserver(function (entries) {
+          inView = entries[0].isIntersecting;
+          if (inView) startAnimation();
+          else stopAnimation();
+        }, { threshold: 0.02 });
+        observer.observe(canvas);
+      } else {
+        inView = true;
+        startAnimation();
+      }
       document.addEventListener("visibilitychange", function () {
         if (document.hidden) stopAnimation();
         else startAnimation();
