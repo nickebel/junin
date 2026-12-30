@@ -1,9 +1,9 @@
-<!DOCTYPE html>
-<html lang="pt-BR" data-theme="sonserina">
+<!doctype html>
+<html lang="pt-BR" data-theme="estufa">
 <head>
-  <meta charset="UTF-8">
+  <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#151713">
+  <meta name="theme-color" content="#F5F2EB">
   <meta name="description" content="Uma surpresa preparada com carinho por Nicko para Juninho. Abra no momento combinado.">
   <title>Uma surpresa para Juninho</title>
   <link rel="canonical" href="https://nickebel.github.io/junin/">
@@ -12,841 +12,517 @@
   <meta property="og:url" content="https://nickebel.github.io/junin/">
   <meta property="og:title" content="Um presente especial para você">
   <meta property="og:description" content="Nicko preparou algo especial para você. A surpresa estará disponível no horário combinado.">
-  <meta property="og:image" content="https://nickebel.github.io/junin/img/memoria-amizade.jpg?v=2">
+  <meta property="og:image" content="https://nickebel.github.io/junin/img/memoria-amizade.jpg?v=3">
   <meta property="og:image:alt" content="Uma fotografia de Nicko e Juninho juntos">
   <meta property="og:image:type" content="image/jpeg">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Um presente especial para você">
   <meta name="twitter:description" content="Nicko preparou algo especial para você. A surpresa estará disponível no horário combinado.">
-  <meta name="twitter:image" content="https://nickebel.github.io/junin/img/memoria-amizade.jpg?v=2">
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect x=%278%27 y=%2714%27 width=%2748%27 height=%2736%27 rx=%274%27 fill=%27%231c211b%27 stroke=%27%23d6bd83%27 stroke-width=%272%27/%3E%3Cpath d=%27m10 17 22 18 22-18%27 fill=%27none%27 stroke=%27%23eee4d2%27 stroke-width=%273%27 stroke-linecap=%27round%27 stroke-linejoin=%27round%27/%3E%3Ccircle cx=%2732%27 cy=%2741%27 r=%276%27 fill=%27%238b2930%27 stroke=%27%23e4c58b%27 stroke-width=%272%27/%3E%3Cpath d=%27m29 41 2 2 4-5%27 fill=%27none%27 stroke=%27%23fff1dc%27 stroke-width=%272%27 stroke-linecap=%27round%27 stroke-linejoin=%27round%27/%3E%3C/svg%3E">
+  <meta name="twitter:image" content="https://nickebel.github.io/junin/img/memoria-amizade.jpg?v=3">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='27' fill='none' stroke='%238E9692' stroke-width='1.3'/%3E%3Cpath d='M16 37c8-20 23-20 32-7-8 15-21 20-32 7Z' fill='none' stroke='%23162621' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M17 38c10 1 18-5 25-16M22 27l5 2m-1 5 5 2m0-11 5 2' fill='none' stroke='%23C08E3B' stroke-width='1.5' stroke-linecap='round'/%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&family=Pinyon+Script&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
   <style>
     :root {
-      color-scheme: dark;
-      --font-title: "Cinzel", Georgia, serif;
-      --font-body: "EB Garamond", Georgia, serif;
-      --font-sign: "Pinyon Script", cursive;
-      --space: clamp(1.2rem, 3vw, 2rem);
-      --page-width: 1160px;
-      --paper-shadow: 0 24px 70px rgba(0,0,0,.28);
-    }
-    [data-theme="sonserina"] {
-      color-scheme: dark;
-      --page: #0b100e;
-      --surface: #13201b;
-      --surface-raised: #192a23;
-      --surface-soft: rgba(24,42,34,.72);
-      --ink: #ece6d8;
-      --muted: #b5b8ad;
-      --muted-strong: #c8c9bd;
-      --line: rgba(224,220,204,.17);
-      --line-strong: rgba(197,160,89,.48);
-      --accent: #c5a059;
-      --accent-soft: #dfc28a;
-      --action: #2f684d;
-      --action-hover: #3b7b5d;
-      --action-ink: #fffdf7;
-      --paper: #e9dfc6;
-      --paper-ink: #2b241b;
-      --shadow: rgba(0,0,0,.48);
-      --header: rgba(11,16,14,.84);
-      --seal: #7f1d27;
-      --seal-light: #a6343d;
-      --lufa-gold: #e1bd68;
-      --sonserina-emerald: #66b28d;
-      --serpent-silver: #c8d2ce;
-    }
-    [data-theme="lufa-lufa"] {
       color-scheme: light;
-      --page: #f4ecd8;
-      --surface: #eae0c8;
-      --surface-raised: #f8f1e2;
-      --surface-soft: rgba(234,224,200,.8);
-      --ink: #261f18;
-      --muted: #5f5445;
-      --muted-strong: #473c30;
-      --line: rgba(54,42,27,.18);
-      --line-strong: rgba(140,88,8,.45);
-      --accent: #8c5808;
-      --accent-soft: #a36c19;
-      --action: #704508;
-      --action-hover: #593707;
-      --action-ink: #fffaf0;
-      --paper: #f5ebd2;
-      --paper-ink: #2b241b;
-      --shadow: rgba(72,49,19,.2);
-      --header: rgba(244,236,216,.9);
-      --seal: #811e25;
-      --seal-light: #a8323d;
-      --lufa-gold: #81520a;
-      --sonserina-emerald: #1d654b;
-      --serpent-silver: #58685f;
+      --font-display: "Instrument Serif", Georgia, serif;
+      --font-ui: "Inter", Arial, sans-serif;
+      --font-meta: "IBM Plex Mono", monospace;
+      --page-width: 1180px;
+      --page: #F5F2EB;
+      --surface: #FBF9F4;
+      --surface-2: #E8DFCD;
+      --ink: #1F1E1C;
+      --muted: #68665F;
+      --line: rgba(31,30,28,.16);
+      --line-strong: rgba(31,30,28,.32);
+      --accent: #C08E3B;
+      --accent-ink: #77511E;
+      --forest: #162621;
+      --silver: #8E9692;
+      --shadow: rgba(31,30,28,.12);
+      --header: rgba(245,242,235,.88);
+      --card-tint: #EEE9DF;
+      --gate-bg: #F5F2EB;
+      --gate-ink: #1F1E1C;
+      --gate-muted: #68665F;
+      --gate-line: rgba(31,30,28,.2);
+    }
+    [data-theme="lago-negro"] {
+      color-scheme: dark;
+      --page: #101915;
+      --surface: #162621;
+      --surface-2: #20322B;
+      --ink: #F0EEE7;
+      --muted: #B6BDB8;
+      --line: rgba(220,228,221,.16);
+      --line-strong: rgba(220,228,221,.34);
+      --accent: #C08E3B;
+      --accent-ink: #E0B96F;
+      --forest: #162621;
+      --silver: #AAB3AE;
+      --shadow: rgba(0,0,0,.28);
+      --header: rgba(16,25,21,.88);
+      --card-tint: #1C2A24;
+      --gate-bg: #101915;
+      --gate-ink: #F0EEE7;
+      --gate-muted: #B6BDB8;
+      --gate-line: rgba(220,228,221,.22);
     }
     * { box-sizing: border-box; }
-    html { scroll-behavior: smooth; scroll-padding-top: 88px; }
+    html { scroll-behavior: smooth; scroll-padding-top: 92px; }
     body {
-      margin: 0;
-      min-width: 320px;
-      overflow-x: hidden;
-      color: var(--ink);
-      background:
-        radial-gradient(ellipse at 50% -10%, rgba(197,160,89,.08), transparent 48%),
-        repeating-linear-gradient(0deg, transparent 0 5px, rgba(255,255,255,.008) 5px 6px),
-        var(--page);
-      font-family: var(--font-body);
-      font-size: 20px;
-      line-height: 1.52;
-      transition: background-color .35s ease, color .35s ease;
+      margin: 0; min-width: 320px; overflow-x: hidden;
+      background: var(--page); color: var(--ink);
+      font-family: var(--font-ui); font-size: 15px; line-height: 1.7;
+      transition: background-color .55s ease, color .55s ease;
     }
-    body::after {
-      content: "";
-      position: fixed;
-      inset: 0;
-      z-index: 30;
-      pointer-events: none;
-      opacity: .12;
-      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.82' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.18'/%3E%3C/svg%3E");
-      mix-blend-mode: soft-light;
+    body::before {
+      content: ""; position: fixed; inset: 0; z-index: 20; pointer-events: none;
+      opacity: .1; mix-blend-mode: multiply;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 160 160' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='grain'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23grain)' opacity='.18'/%3E%3C/svg%3E");
     }
+    [data-theme="lago-negro"] body::before { opacity: .055; mix-blend-mode: screen; }
     a { color: inherit; text-decoration: none; }
     button { font: inherit; }
-    button:focus-visible, a:focus-visible {
-      outline: 2px solid var(--accent-soft);
-      outline-offset: 4px;
-    }
+    button:focus-visible, a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
     img { display: block; max-width: 100%; }
     .skip-link {
-      position: fixed; top: 8px; left: 8px; z-index: 100;
-      padding: 10px 14px; color: #fff; background: #17271f;
-      transform: translateY(-150%); border: 1px solid var(--accent);
+      position: fixed; top: 8px; left: 8px; z-index: 1000; padding: 9px 13px;
+      color: #fff; background: var(--forest); transform: translateY(-160%);
     }
     .skip-link:focus { transform: translateY(0); }
     .site-header {
-      position: sticky; top: 0; z-index: 25;
-      background: var(--header);
-      border-bottom: 1px solid var(--line);
-      backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px);
+      position: sticky; top: 0; z-index: 50;
+      background: var(--header); border-bottom: 1px solid var(--line);
+      backdrop-filter: blur(18px); -webkit-backdrop-filter: blur(18px);
+      transition: background .55s ease, border-color .55s ease;
     }
     .header-inner {
-      width: min(var(--page-width), calc(100% - 40px));
-      min-height: 76px; margin: 0 auto;
-      display: flex; align-items: center; justify-content: space-between; gap: 20px;
+      width: min(var(--page-width), calc(100% - 56px)); min-height: 76px;
+      margin: 0 auto; display: grid; grid-template-columns: 1fr auto 1fr;
+      align-items: center; gap: 24px;
     }
-    .brand {
-      font-family: var(--font-title); font-size: 15px; font-weight: 600;
-      letter-spacing: .08em; line-height: 1.35; white-space: nowrap;
+    .wordmark { display: inline-flex; flex-direction: column; width: max-content; }
+    .wordmark strong {
+      font: 500 22px/1 var(--font-display); letter-spacing: .045em;
     }
-    .brand small {
-      display: block; margin-top: 3px; color: var(--muted);
-      font: 10px/1.3 var(--font-title); letter-spacing: .18em; text-transform: uppercase;
+    .wordmark span {
+      margin-top: 6px; color: var(--muted); font: 8px/1.4 var(--font-meta);
+      letter-spacing: .09em; text-transform: uppercase;
     }
-    .main-nav { display: flex; align-items: center; gap: clamp(12px,2vw,28px); }
+    .main-nav { display: flex; align-items: center; gap: clamp(17px,2.5vw,34px); }
     .main-nav a {
-      color: var(--muted); font: 10px/1.4 var(--font-title);
-      letter-spacing: .1em; text-transform: uppercase; transition: color .2s;
+      min-height: 44px; display: inline-flex; align-items: center;
+      color: var(--muted); font: 10px var(--font-meta);
+      letter-spacing: .035em; transition: color .25s ease;
     }
-    .main-nav a:hover { color: var(--accent-soft); }
-    .theme-switch {
-      display: flex; flex-shrink: 0; gap: 3px; padding: 4px;
-      border: 1px solid var(--line); border-radius: 999px; background: var(--surface);
+    .main-nav a:hover { color: var(--accent-ink); }
+    .mode-switch {
+      justify-self: end; display: inline-flex; gap: 3px; padding: 3px;
+      border: 1px solid var(--line); border-radius: 999px;
+      background: var(--surface); transition: background .55s ease;
     }
-    .theme-switch button {
+    .mode-switch button {
       min-height: 36px; padding: 0 12px; border: 0; border-radius: 999px;
-      color: var(--muted); background: transparent; cursor: pointer;
-      font: 10px var(--font-title); letter-spacing: .06em;
-      transition: color .2s, background .2s;
+      background: transparent; color: var(--muted); cursor: pointer;
+      font: 9px var(--font-meta); white-space: nowrap; transition: all .35s ease;
     }
-    .theme-switch button[aria-pressed="true"] { color: var(--action-ink); background: var(--action); }
-    .page-shell { opacity: 1; transition: opacity .55s ease, filter .65s ease; }
-    .page-shell.is-ink-revealing { opacity: .18; filter: blur(2px); }
-    main { width: min(var(--page-width), calc(100% - 48px)); margin: 0 auto; }
-    section { position: relative; padding: clamp(76px,10vw,128px) 0; }
-    .hero {
-      min-height: min(820px, calc(100svh - 76px));
-      display: grid; align-items: center;
-      padding: clamp(65px,9vw,116px) 0 clamp(70px,9vw,110px);
-      isolation: isolate;
+    .mode-switch button[aria-pressed="true"] { background: var(--forest); color: #F5F2EB; }
+    [data-theme="lago-negro"] .mode-switch button[aria-pressed="true"] { background: #E8DFCD; color: #162621; }
+    main { width: min(var(--page-width), calc(100% - 56px)); margin: 0 auto; }
+    section { padding: clamp(76px,10vw,132px) 0; scroll-margin-top: 96px; }
+    .meta {
+      color: var(--muted); font: 9px/1.6 var(--font-meta);
+      letter-spacing: .12em; text-transform: uppercase;
     }
-    #stardust {
-      position: absolute; inset: 0; z-index: -1; width: 100%; height: 100%;
-      pointer-events: none; opacity: .72;
-    }
-    .hero::before {
-      content: ""; position: absolute; z-index: -1; inset: 4% -12vw 0;
-      background: radial-gradient(ellipse at 65% 48%, rgba(197,160,89,.085), transparent 48%);
-      pointer-events: none;
-    }
-    .hero-grid {
-      display: grid; grid-template-columns: minmax(0,1.15fr) minmax(310px,.85fr);
-      align-items: center; gap: clamp(38px,7vw,96px);
-    }
-    .eyebrow {
-      display: inline-flex; align-items: center; gap: 12px;
-      color: var(--accent-soft); font: 10px var(--font-title);
-      letter-spacing: .19em; text-transform: uppercase;
-    }
-    .eyebrow::before { content: ""; width: 32px; height: 1px; background: var(--accent); }
-    h1,h2,h3,p { margin-top: 0; }
-    h1,h2,h3 { font-weight: 500; }
-    .display-title {
-      max-width: 790px; margin: 26px 0 24px;
-      font: 500 clamp(42px,6.3vw,78px)/1.12 var(--font-title);
-      letter-spacing: -.045em; text-wrap: balance;
-    }
-    .display-title em { color: var(--accent-soft); font-style: normal; }
-    .hero-copy {
-      max-width: 57ch; color: var(--muted); font-size: clamp(21px,2.1vw,25px);
-      line-height: 1.48;
-    }
-    .hero-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; margin-top: 34px; }
-    .btn {
-      display: inline-flex; min-height: 50px; align-items: center; justify-content: center; gap: 12px;
-      padding: 0 22px; border: 1px solid transparent; border-radius: 3px;
-      color: var(--action-ink); background: var(--action);
-      font: 10px var(--font-title); letter-spacing: .1em; text-transform: uppercase;
-      cursor: pointer; transition: transform .22s, background .22s, box-shadow .22s;
-    }
-    .btn:hover { transform: translateY(-2px); background: var(--action-hover); box-shadow: 0 9px 24px var(--shadow); }
-    .btn-quiet {
-      color: var(--ink); background: transparent; border-color: var(--line-strong);
-    }
-    .btn-quiet:hover { color: var(--accent-soft); background: var(--surface); }
-    .hero-note {
-      margin-top: 46px; color: var(--muted); font-size: 16px; font-style: italic;
-    }
-    .hero-note span { color: var(--accent-soft); }
-    .hero-portraits {
-      display: grid; grid-template-columns: 1fr 1fr; gap: 14px;
-      align-items: center; position: relative;
-    }
-    .hero-portraits::before {
-      content: ""; position: absolute; inset: 12% -8% 5%; z-index: -1;
-      border: 1px solid var(--line-strong); transform: rotate(-5deg);
-    }
-    .hero-portrait { position: relative; min-width: 0; }
-    .hero-portrait:nth-child(2) { margin-top: 54px; }
-    .portrait-button {
-      position: relative; display: block; width: 100%; padding: 10px;
-      border: 1px solid var(--line-strong); background: var(--surface);
-      box-shadow: 0 18px 45px var(--shadow); cursor: pointer;
-      transition: transform .3s ease, border-color .3s;
-    }
-    .portrait-button::before, .portrait-button::after {
-      content: ""; position: absolute; width: 26px; height: 26px; z-index: 2; pointer-events: none;
-      border-color: var(--accent); border-style: solid; opacity: .8;
-    }
-    .portrait-button::before { top: 4px; left: 4px; border-width: 1px 0 0 1px; }
-    .portrait-button::after { right: 4px; bottom: 4px; border-width: 0 1px 1px 0; }
-    .portrait-button:hover { transform: translateY(-5px) rotate(-1deg); border-color: var(--accent); }
-    .portrait-button img { width: 100%; aspect-ratio: 4/5; object-fit: contain; background: rgba(0,0,0,.12); }
-    .portrait-label {
-      display: block; padding: 13px 4px 7px; color: var(--ink);
-      font: 10px var(--font-title); letter-spacing: .12em; text-align: center; text-transform: uppercase;
-    }
-    .portrait-label small { display: block; margin-top: 5px; color: var(--muted); font: 15px var(--font-body); letter-spacing: 0; text-transform: none; }
-    .section-heading { display: flex; flex-direction: column; align-items: flex-start; gap: 10px; margin-bottom: clamp(38px,6vw,68px); }
-    .section-heading h2 {
-      max-width: 850px; margin: 0; font: 500 clamp(30px,4.5vw,51px)/1.16 var(--font-title);
+    .section-head { display: grid; grid-template-columns: 1fr minmax(210px, .56fr); gap: 36px; align-items: end; margin-bottom: 42px; }
+    .section-head .meta { margin: 0 0 12px; color: var(--accent-ink); }
+    .section-head h2 {
+      margin: 0; font: 400 clamp(38px,5.1vw,63px)/.98 var(--font-display);
       letter-spacing: -.025em; text-wrap: balance;
     }
-    .section-heading p { max-width: 60ch; margin: 6px 0 0; color: var(--muted); font-size: 19px; }
-    .chapter-kicker { color: var(--accent); font: 11px var(--font-title); letter-spacing: .15em; text-transform: uppercase; }
-    .ornament-divider { display: flex; align-items: center; justify-content: center; gap: 16px; margin: 2px 0; color: var(--accent); opacity: .8; }
-    .ornament-divider::before,.ornament-divider::after { content: ""; height: 1px; width: min(34%,250px); background: linear-gradient(90deg,transparent,var(--line-strong)); }
-    .ornament-divider::after { transform: scaleX(-1); }
-    .ornament-divider svg { width: 58px; height: 18px; flex: 0 0 auto; }
-    .profiles {
-      display: grid; grid-template-columns: 1fr 1fr; gap: 0;
-      border-top: 1px solid var(--line); border-bottom: 1px solid var(--line);
+    .section-head p { max-width: 42ch; margin: 0; color: var(--muted); font-size: 14px; line-height: 1.8; }
+    .hairline { height: 1px; background: var(--line); }
+    .hero { padding: 34px 0 94px; }
+    .hero-topline {
+      display: flex; align-items: center; justify-content: space-between; gap: 18px;
+      margin: 0 0 18px;
     }
-    .profile { padding: 32px clamp(18px,4vw,52px) 38px 0; }
-    .profile + .profile { padding: 32px 0 38px clamp(18px,4vw,52px); border-left: 1px solid var(--line); }
-    .profile-top { display: flex; align-items: center; gap: 22px; margin-bottom: 22px; }
-    .profile-image {
-      width: 108px; height: 118px; flex: 0 0 auto; padding: 6px;
-      border: 1px solid var(--line-strong); background: var(--surface);
+    .hero-topline .meta:last-child { text-align: right; }
+    .hero-stage {
+      min-height: clamp(440px,57vw,660px); position: relative; overflow: hidden;
+      display: grid; grid-template-columns: 1fr 1fr; isolation: isolate;
+      background: #26332d;
     }
-    .profile-image img { width: 100%; height: 100%; object-fit: contain; }
-    .profile h3 { margin: 5px 0 0; font: 500 clamp(23px,3vw,32px) var(--font-title); }
-    .profile p { max-width: 50ch; margin-bottom: 22px; color: var(--muted); font-size: 21px; line-height: 1.55; }
-    .tags { display: flex; flex-wrap: wrap; gap: 8px; }
-    .tag {
-      padding: 6px 11px; border: 1px solid var(--line); color: var(--muted-strong);
-      font: 9px var(--font-title); letter-spacing: .08em; text-transform: uppercase;
+    .hero-half { position: relative; min-width: 0; overflow: hidden; }
+    .hero-half + .hero-half { border-left: 1px solid rgba(255,255,255,.24); }
+    .hero-half img {
+      width: 100%; height: 100%; min-height: clamp(440px,57vw,660px);
+      object-fit: cover; filter: grayscale(.72) saturate(.55) contrast(.92);
+      transform: scale(1.015); transition: filter .7s ease, transform 1.2s cubic-bezier(.2,.7,.2,1);
     }
-    .duo-note {
-      display: grid; grid-template-columns: minmax(180px,.7fr) 1.3fr; gap: 34px;
-      align-items: start; margin-top: 52px; padding: 28px 0 0; border-top: 1px solid var(--line);
+    .hero-half:hover img { filter: grayscale(.12) saturate(.82); transform: scale(1.045); }
+    .hero-half::after { content:""; position:absolute; inset:0; pointer-events:none; }
+    .hero-half--silver::after { background: linear-gradient(145deg, rgba(17,32,28,.44), rgba(17,32,28,.05) 58%, rgba(17,32,28,.36)); }
+    .hero-half--honey::after { background: linear-gradient(145deg, rgba(91,63,27,.34), rgba(91,63,27,.02) 54%, rgba(91,63,27,.28)); }
+    .hero-half-label {
+      position: absolute; z-index: 2; left: 24px; bottom: 22px;
+      color: #fff; text-shadow: 0 2px 16px rgba(0,0,0,.4);
+      font: 9px var(--font-meta); letter-spacing: .16em; text-transform: uppercase;
     }
-    .duo-note h3 { margin: 9px 0 0; font: 500 clamp(23px,3vw,31px) var(--font-title); }
-    .duo-note p { max-width: 66ch; margin: 0; color: var(--muted); font-size: 23px; }
-    .chapters { display: grid; gap: 44px; }
-    .chapter {
-      display: grid; grid-template-columns: minmax(0,1.2fr) minmax(240px,.8fr);
-      gap: clamp(28px,6vw,80px); align-items: center;
+    .hero-half-label small {
+      display: block; margin-top: 5px; font: 13px var(--font-display);
+      letter-spacing: .02em; text-transform: none;
     }
-    .chapter.reverse { grid-template-columns: minmax(240px,.8fr) minmax(0,1.2fr); }
-    .chapter.reverse .chapter-art { order: -1; }
-    .chapter-number { display: block; margin-bottom: 8px; color: var(--accent); font: 500 clamp(42px,6vw,66px)/1 var(--font-title); }
-    .chapter h3 { margin: 0 0 14px; font: 500 clamp(25px,3vw,35px)/1.2 var(--font-title); }
-    .chapter p { max-width: 59ch; margin: 0; color: var(--muted); font-size: 22px; }
-    .chapter-art { max-width: 320px; width: 100%; justify-self: end; }
-    .chapter.reverse .chapter-art { justify-self: start; }
-    .art-frame {
-      position: relative; padding: 12px; border: 1px double var(--accent);
-      background: var(--surface); box-shadow: 12px 14px 0 rgba(0,0,0,.1), 0 18px 42px var(--shadow);
+    .hero-center {
+      position: absolute; z-index: 4; left: 50%; top: 50%; transform: translate(-50%,-50%);
+      width: min(78%, 710px); padding: clamp(24px,4vw,52px) clamp(20px,4vw,46px);
+      text-align: center; color: #F5F2EB;
+      background: rgba(22,38,33,.78); border: 1px solid rgba(245,242,235,.36);
+      box-shadow: 0 22px 70px rgba(0,0,0,.2);
+      backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
     }
-    .art-frame::before {
-      content: ""; position: absolute; inset: 5px; border: 1px solid var(--line-strong); pointer-events: none;
+    .hero-center .meta { color: #D7C7A6; }
+    .hero-center h1 {
+      margin: 17px 0 18px; font: 400 clamp(38px,6vw,75px)/.99 var(--font-display);
+      letter-spacing: -.035em; text-wrap: balance;
     }
-    .art-frame img { width: 100%; aspect-ratio: 1/1; object-fit: contain; }
-    .truth-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 20px; }
-    .truth-card {
-      min-height: 230px; position: relative; padding: 0; border: 3px double var(--accent);
-      background: var(--surface); color: var(--ink); text-align: left; cursor: pointer;
-      box-shadow: inset 0 0 0 5px var(--surface), inset 0 0 0 6px var(--line-strong);
-      transition: transform .25s, background .25s, border-color .25s;
+    .hero-center h1 em { color: #D9B77A; font-style: italic; }
+    .hero-center p {
+      max-width: 45ch; margin: 0 auto; color: rgba(245,242,235,.86);
+      font: 400 clamp(17px,2vw,20px)/1.5 var(--font-display);
     }
-    .truth-card:hover { transform: translateY(-4px); background: var(--surface-raised); }
-    .truth-card-inner { min-height: 224px; display: flex; flex-direction: column; justify-content: space-between; gap: 30px; padding: 28px; }
-    .truth-index { color: var(--accent); font: 10px var(--font-title); letter-spacing: .16em; text-transform: uppercase; }
-    .truth-title { display: block; font: 500 clamp(24px,3vw,34px)/1.15 var(--font-title); }
-    .truth-hint { display: block; margin-top: 10px; color: var(--muted); font-size: 16px; font-style: italic; }
-    .truth-back { display: none; }
-    .truth-card.is-revealed .truth-front { display: none; }
-    .truth-card.is-revealed .truth-back { display: flex; animation: ink-rise .32s ease both; }
-    .truth-back p { margin: 20px 0 0; color: var(--muted-strong); font-size: 22px; line-height: 1.45; }
-    .memory-tools { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: -18px 0 30px; }
-    .filter-btn {
-      min-height: 38px; padding: 0 14px; border: 1px solid var(--line);
+    .hero-bottom {
+      display: flex; justify-content: space-between; align-items: center; gap: 18px;
+      padding-top: 18px;
+    }
+    .scroll-cue { display: inline-flex; align-items: center; gap: 10px; color: var(--muted); }
+    .scroll-cue::before { content: ""; width: 34px; height: 1px; background: var(--accent); }
+    .manifesto { display: grid; grid-template-columns: .7fr 1.3fr; gap: clamp(32px,8vw,108px); }
+    .manifesto-title { position: sticky; top: 120px; align-self: start; }
+    .manifesto-title .meta { color: var(--accent-ink); }
+    .manifesto-title h2 { margin: 14px 0 0; font: 400 clamp(40px,5vw,60px)/.98 var(--font-display); }
+    .manifesto-copy { max-width: 690px; }
+    .manifesto-copy p {
+      margin: 0 0 22px; color: var(--muted);
+      font: 400 clamp(20px,2.4vw,27px)/1.45 var(--font-display);
+    }
+    .manifesto-copy p:first-child { color: var(--ink); }
+    .reading-table { margin-top: 42px; border-top: 1px solid var(--line-strong); }
+    .reading-row {
+      display: grid; grid-template-columns: minmax(145px,.7fr) 1.3fr;
+      gap: 20px; padding: 15px 0; border-bottom: 1px solid var(--line);
+    }
+    .reading-row dt { color: var(--muted); font: 9px/1.6 var(--font-meta); letter-spacing: .08em; text-transform: uppercase; }
+    .reading-row dd { margin: 0; color: var(--ink); font-size: 13px; }
+    .people-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+    .person-card {
+      display: grid; grid-template-columns: minmax(135px,.72fr) 1fr;
+      min-height: 350px; border: 1px solid var(--line); background: var(--surface);
+      transition: background .55s ease, border-color .55s ease;
+    }
+    .person-visual { position: relative; min-height: 100%; padding: 15px; display: grid; place-items: center; overflow: hidden; }
+    .person-visual::before {
+      content: ""; position: absolute; inset: 12px;
+      border: 1px solid var(--line-strong); pointer-events: none;
+    }
+    .person-visual img {
+      width: 100%; max-height: 290px; object-fit: contain;
+      filter: saturate(.78); transition: filter .65s ease, transform .8s ease;
+    }
+    .person-card:hover .person-visual img { filter: saturate(1); transform: scale(1.035); }
+    .person-card--nicko .person-visual { background: #E8DFCD; }
+    .person-card--juninho .person-visual { background: #DCE0DA; }
+    [data-theme="lago-negro"] .person-card--nicko .person-visual { background: #514332; }
+    [data-theme="lago-negro"] .person-card--juninho .person-visual { background: #263A33; }
+    .person-info { padding: clamp(22px,3vw,36px); display: flex; flex-direction: column; justify-content: center; }
+    .person-info .meta { color: var(--accent-ink); }
+    .person-info h3 { margin: 12px 0 5px; font: 400 clamp(32px,4vw,46px)/1 var(--font-display); }
+    .person-role { margin: 0 0 19px; color: var(--muted); font: italic 17px var(--font-display); }
+    .person-info p { margin: 0; color: var(--muted); font-size: 13px; line-height: 1.8; }
+    .person-tags { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 20px; }
+    .person-tags span {
+      padding: 5px 8px; border: 1px solid var(--line); color: var(--muted);
+      font: 8px var(--font-meta); letter-spacing: .04em; text-transform: uppercase;
+    }
+    .archive-intro { max-width: 58ch; margin: -12px 0 34px auto; color: var(--muted); font-size: 14px; }
+    .timeline-grid { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 12px; }
+    .timeline-card {
+      min-width: 0; padding: 0; text-align: left; color: var(--ink);
+      background: var(--surface); border: 1px solid var(--line); cursor: pointer;
+      transition: transform .35s ease, background .55s ease, border-color .3s ease;
+    }
+    .timeline-card:hover { transform: translateY(-5px); border-color: var(--silver); }
+    .timeline-image { position: relative; min-height: 185px; overflow: hidden; background: var(--card-tint); }
+    .timeline-image img {
+      width: 100%; height: 185px; object-fit: cover;
+      filter: grayscale(.68) saturate(.5); transition: filter .7s ease, transform .9s ease;
+    }
+    .timeline-card:hover .timeline-image img { filter: grayscale(.08) saturate(.85); transform: scale(1.045); }
+    .timeline-art {
+      height: 185px; position: relative; overflow: hidden;
+      display: grid; place-items: center;
+      background: linear-gradient(135deg, #D8D4CB, #ECE8DE);
+    }
+    .timeline-art--silver { background: linear-gradient(145deg,#DDE1DC,#BFC8C1); }
+    .timeline-art--honey { background: linear-gradient(145deg,#E8DFCD,#D7C19A); }
+    .timeline-art::before, .timeline-art::after {
+      content: ""; position: absolute; width: 110px; height: 110px;
+      border: 1px solid rgba(31,30,28,.3); border-radius: 50%;
+    }
+    .timeline-art::after { width: 68px; height: 68px; transform: translate(22px,15px); border-color: rgba(192,142,59,.75); }
+    .timeline-art span { position: relative; z-index: 1; color: #26332D; font: italic 42px var(--font-display); }
+    .timeline-copy { padding: 18px 17px 20px; }
+    .timeline-copy .meta { color: var(--accent-ink); }
+    .timeline-copy h3 { margin: 10px 0 8px; font: 400 24px/1.08 var(--font-display); }
+    .timeline-copy p { min-height: 60px; margin: 0; color: var(--muted); font-size: 12px; line-height: 1.7; }
+    .timeline-open { display: block; margin-top: 18px; color: var(--ink); font: 8px var(--font-meta); letter-spacing: .1em; text-transform: uppercase; }
+    .case-layout { display: grid; grid-template-columns: .75fr 1.25fr; gap: 54px; align-items: start; }
+    .case-intro h2 { max-width: 8ch; margin: 12px 0 20px; font: 400 clamp(42px,5vw,60px)/.97 var(--font-display); }
+    .case-intro p { max-width: 34ch; margin: 0; color: var(--muted); font-size: 14px; }
+    .scenario-list { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 25px; }
+    .scenario-button {
+      min-height: 43px; padding: 0 14px; border: 1px solid var(--line-strong);
       background: transparent; color: var(--muted); cursor: pointer;
-      font: 9px var(--font-title); letter-spacing: .1em; text-transform: uppercase;
+      font: 9px var(--font-meta); letter-spacing: .03em; transition: all .25s ease;
     }
-    .filter-btn[aria-pressed="true"] { border-color: var(--accent); color: var(--ink); background: var(--surface); }
-    .memory-grid { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 24px; }
-    .memory-item { min-width: 0; }
-    .memory-item[hidden] { display: none; }
-    .memory-frame {
-      position: relative; display: block; width: 100%; padding: 10px;
-      border: 1px solid var(--line-strong); background: var(--surface);
-      box-shadow: 0 12px 26px var(--shadow); cursor: pointer;
-      transition: transform .3s ease, box-shadow .3s ease;
+    .scenario-button[aria-pressed="true"] { background: var(--forest); border-color: var(--forest); color: #F5F2EB; }
+    [data-theme="lago-negro"] .scenario-button[aria-pressed="true"] { background: #E8DFCD; border-color: #E8DFCD; color: #162621; }
+    .scenario-result {
+      display: grid; grid-template-columns: 1fr 1fr; border-top: 1px solid var(--line-strong);
+      border-bottom: 1px solid var(--line-strong); animation: reveal .4s ease both;
     }
-    .memory-frame::before,.memory-frame::after {
-      content: ""; position: absolute; z-index: 1; width: 23px; height: 23px;
-      border: solid var(--accent); pointer-events: none;
+    .scenario-side { padding: 22px 24px 25px 0; }
+    .scenario-side + .scenario-side { padding: 22px 0 25px 24px; border-left: 1px solid var(--line); }
+    .scenario-side .meta { color: var(--accent-ink); }
+    .scenario-side h3 { margin: 9px 0 8px; font: 400 27px var(--font-display); }
+    .scenario-side p { margin: 0; color: var(--muted); font: 16px/1.55 var(--font-display); }
+    .curation { display: grid; grid-template-columns: 1.1fr .9fr; gap: 18px; align-items: stretch; }
+    .curation-photo { min-height: 300px; position: relative; overflow: hidden; background: var(--card-tint); }
+    .curation-photo img {
+      width: 100%; height: 100%; min-height: 300px; object-fit: cover;
+      filter: grayscale(.55) saturate(.62); transition: filter .7s ease, transform 1s ease;
     }
-    .memory-frame::before { top: 4px; left: 4px; border-width: 1px 0 0 1px; }
-    .memory-frame::after { bottom: 4px; right: 4px; border-width: 0 1px 1px 0; }
-    .memory-frame:hover { transform: translateY(-5px) rotate(-.5deg); box-shadow: 0 20px 36px var(--shadow); }
-    .memory-frame img { width: 100%; aspect-ratio: 4/5; object-fit: contain; background: rgba(0,0,0,.11); }
-    .memory-caption {
-      min-height: 48px; padding: 11px 5px 0; color: var(--muted);
-      font-size: 17px; line-height: 1.3; outline: none;
+    .curation-photo:hover img { filter: grayscale(0) saturate(.9); transform: scale(1.025); }
+    .curation-photo figcaption {
+      position: absolute; left: 0; right: 0; bottom: 0; padding: 40px 22px 18px;
+      color: #fff; background: linear-gradient(transparent,rgba(0,0,0,.65));
     }
-
-    .memory-kind { display: block; margin-top: 7px; color: var(--accent-soft); font: 9px var(--font-title); letter-spacing: .13em; text-transform: uppercase; }
-    .letter-layout { display: grid; grid-template-columns: minmax(220px,.65fr) minmax(0,1.35fr); gap: clamp(36px,7vw,92px); align-items: start; }
-    .letter-aside p { max-width: 33ch; color: var(--muted); font-size: 21px; }
-    .letter-aside .art-frame { width: min(100%,230px); margin-top: 28px; }
-    .letter-paper {
-      position: relative; padding: clamp(28px,5vw,64px);
-      color: var(--paper-ink); background:
-        radial-gradient(ellipse at 20% 8%, rgba(255,255,255,.55), transparent 48%),
-        repeating-linear-gradient(0deg, transparent 0 6px, rgba(97,70,33,.025) 6px 7px),
-        var(--paper);
-      border: 1px solid rgba(116,80,34,.55);
-      box-shadow: 0 20px 55px var(--shadow), inset 0 0 45px rgba(118,79,32,.12);
+    .curation-photo figcaption .meta { color: #E7D8B8; }
+    .curation-photo figcaption strong { display: block; margin-top: 5px; font: 400 29px var(--font-display); }
+    .curation-note {
+      min-height: 300px; padding: clamp(26px,4vw,48px);
+      display: flex; flex-direction: column; justify-content: space-between;
+      background: var(--surface-2); color: #1F1E1C;
     }
-    .letter-paper::before {
-      content: ""; position: absolute; inset: 10px; border: 1px solid rgba(126,84,34,.42);
-      pointer-events: none;
+    .curation-note .meta { color: #77511E; }
+    .curation-note blockquote {
+      margin: 28px 0; font: italic clamp(27px,3.5vw,41px)/1.12 var(--font-display);
     }
-    .letter-paper::after {
-      content: ""; position: absolute; inset: 15px;
-      background:
-        linear-gradient(var(--accent),var(--accent)) left top/28px 1px no-repeat,
-        linear-gradient(var(--accent),var(--accent)) left top/1px 28px no-repeat,
-        linear-gradient(var(--accent),var(--accent)) right bottom/28px 1px no-repeat,
-        linear-gradient(var(--accent),var(--accent)) right bottom/1px 28px no-repeat;
-      opacity: .7; pointer-events: none;
+    .curation-note p { margin: 0; color: #5F594E; font-size: 12px; }
+    .ritual {
+      display: grid; grid-template-columns: .65fr 1.35fr; gap: clamp(30px,7vw,90px); align-items: start;
     }
-    .letter-sealed { min-height: 360px; display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 22px; text-align: center; }
-    .letter-sealed .eyebrow { color: #74552b; }
-    .letter-sealed .eyebrow::before { background: #a47a3c; }
-    .letter-sealed p { max-width: 28ch; margin: 0; color: #443625; font: 500 clamp(22px,3vw,28px) var(--font-title); }
-    .wax-seal {
-      position: relative; width: 100px; height: 100px; display: grid; place-items: center;
-      border: 0; border-radius: 50%; color: #f7e8d0; cursor: pointer;
-      background:
-        radial-gradient(circle at 34% 27%, rgba(255,255,255,.36), transparent 18%),
-        radial-gradient(circle at 42% 35%, var(--seal-light), var(--seal) 62%, #4f1118 100%);
-      box-shadow: 0 8px 13px rgba(48,20,15,.42), inset 0 2px 4px rgba(255,255,255,.28), inset 0 -7px 10px rgba(43,8,12,.38);
-      transition: transform .25s, filter .25s;
+    .ritual-intro h2 { margin: 12px 0 15px; font: 400 clamp(42px,5vw,58px)/.98 var(--font-display); }
+    .ritual-intro p { color: var(--muted); font-size: 14px; }
+    .letter-card {
+      position: relative; padding: clamp(28px,5vw,62px);
+      color: #292722; background:
+        radial-gradient(ellipse at 17% 10%,rgba(255,255,255,.8),transparent 42%),
+        repeating-linear-gradient(0deg,transparent 0 7px,rgba(81,68,47,.025) 7px 8px),
+        #EEE8DA;
+      border: 1px solid rgba(93,79,55,.35);
+      box-shadow: 0 22px 60px var(--shadow);
     }
-    .wax-seal::before { content: ""; position: absolute; inset: 8px; border: 1px solid rgba(245,210,163,.5); border-radius: 50%; }
-    .wax-seal:hover { transform: rotate(-6deg) scale(1.05); filter: brightness(1.1); }
-    .wax-seal svg { width: 42px; height: 42px; filter: drop-shadow(0 2px 1px rgba(0,0,0,.3)); }
-    .wax-seal.is-breaking { animation: seal-break .55s ease forwards; }
-    .letter-opened { position: relative; z-index: 1; }
-    .letter-opened[hidden],.letter-sealed[hidden] { display: none; }
-    .letter-body {
-      max-width: 62ch; margin: 0 auto; color: #2c241b;
-      font: 400 clamp(20px,2.2vw,25px)/1.58 var(--font-body);
+    .letter-card::before { content:""; position:absolute; inset:10px; border:1px solid rgba(93,79,55,.24); pointer-events:none; }
+    .letter-card > * { position: relative; z-index: 1; }
+    .letter-meta { color:#716A5E; font:8px var(--font-meta); letter-spacing:.14em; text-transform:uppercase; }
+    .letter-seal-button {
+      width:76px; height:76px; display:grid; place-items:center; margin:30px auto;
+      border:0; border-radius:50%; color:#F5EADC; cursor:pointer;
+      background:radial-gradient(circle at 34% 28%,#C05C52,#8B2930 62%,#52191D);
+      box-shadow:0 7px 15px rgba(38,18,15,.27),inset 0 2px 4px rgba(255,255,255,.3),inset 0 -6px 8px rgba(0,0,0,.24);
+      transition:transform .3s ease,opacity .35s ease;
     }
-    .letter-body p { margin: 0 0 18px; }
-    .letter-body .letter-greeting { font-style: italic; font-weight: 600; }
-    .letter-body .letter-signoff { margin-top: 28px; }
-    .signature { display: inline-block; margin-top: 7px; color: #65411f; font: 42px var(--font-sign); }
-
-    .letter-controls {
-      display: flex; flex-wrap: wrap; gap: 12px; margin-top: 32px; padding-top: 22px;
-      border-top: 1px solid rgba(83,59,29,.22);
+    .letter-seal-button:hover { transform:rotate(-7deg) scale(1.05); }
+    .letter-seal-button.is-open { opacity:0; transform:scale(.62) rotate(20deg); pointer-events:none; }
+    .letter-seal-button svg { width:32px; height:32px; }
+    .letter-open-state[hidden] { display:none; }
+    .letter-closed-state { text-align:center; }
+    .letter-closed-state p { margin:0; color:#4E493F; font:italic 25px var(--font-display); }
+    .letter-body { max-width:64ch; margin:0 auto; font:400 clamp(18px,2.1vw,22px)/1.62 var(--font-display); }
+    .letter-body p { margin:0 0 17px; }
+    .letter-body .greeting { font-style:italic; }
+    .letter-body .signoff { margin-top:28px; }
+    .signature { display:inline-block; margin-top:6px; color:#77511E; font:italic 35px var(--font-display); }
+    .letter-close {
+      display:block; margin:30px auto 0; border:0; border-bottom:1px solid rgba(41,39,34,.5);
+      padding:8px 2px; background:transparent; color:#4E493F; cursor:pointer;
+      font:9px var(--font-meta); letter-spacing:.1em; text-transform:uppercase;
     }
-    .letter-controls .btn { font-size: 9px; }
-    .letter-controls .btn-quiet { color: #443625; border-color: rgba(83,59,29,.4); }
     .footer {
-      padding: 48px 24px 36px; border-top: 1px solid var(--line);
-      text-align: center;
+      margin-top: 40px; padding: 72px 28px 36px; color:#F5F2EB;
+      background: #162621; text-align:center;
     }
-    .footer-mark { margin: 0 0 9px; font: italic 26px var(--font-title); }
-    .footer-meta { color: var(--muted); font: 9px var(--font-title); letter-spacing: .15em; text-transform: uppercase; }
-    .toast {
-      position: fixed; right: 22px; bottom: 22px; z-index: 80;
-      max-width: min(340px,calc(100% - 44px)); padding: 13px 17px;
-      color: var(--ink); background: var(--surface-raised); border: 1px solid var(--accent);
-      box-shadow: 0 12px 32px var(--shadow); font-size: 17px;
-      opacity: 0; transform: translateY(12px); pointer-events: none;
-      transition: opacity .25s, transform .25s;
+    .footer-symbol { width:66px; height:66px; margin:0 auto 22px; }
+    .footer-brand { margin:0; font:400 clamp(34px,5vw,52px)/1 var(--font-display); letter-spacing:.035em; }
+    .footer-sub { margin:10px 0 32px; color:#C3C9C3; font:9px var(--font-meta); letter-spacing:.16em; text-transform:uppercase; }
+    .footer-bottom {
+      display:flex; align-items:center; justify-content:space-between; gap:20px;
+      max-width:var(--page-width); margin:0 auto; padding-top:22px;
+      border-top:1px solid rgba(245,242,235,.2); color:#B7C0B9;
+      font:8px var(--font-meta); letter-spacing:.09em; text-transform:uppercase;
     }
-    .toast.is-visible { opacity: 1; transform: translateY(0); }
-    .spell-curtain {
-      position: fixed; inset: 0; z-index: 70; display: none; place-items: center;
-      padding: 30px; color: #eadfc8; text-align: center;
-      background: radial-gradient(ellipse at center, #1d2c23 0, #0b100e 70%);
+    .story-overlay {
+      position:fixed; inset:0; z-index:100; display:grid; grid-template-columns:1fr min(520px,92vw);
+      background:rgba(12,18,15,.0); visibility:hidden; pointer-events:none;
+      transition:background .4s ease,visibility .4s;
     }
-    .spell-curtain.is-open { display: grid; animation: curtain-in .35s ease both; }
-    .spell-map { width: min(600px,90vw); max-height: 70vh; opacity: .9; }
-    .spell-map path,.spell-map line { fill: none; stroke: #c5a059; stroke-width: .8; stroke-dasharray: 700; stroke-dashoffset: 700; animation: draw-map 1.8s ease forwards; }
-    .spell-title { margin: 12px 0 0; color: #e8d5a9; font: 500 clamp(20px,3vw,30px) var(--font-title); letter-spacing: .08em; }
-    .spell-subtitle { margin: 8px 0 0; color: #b8b19f; font-size: 19px; font-style: italic; }
-    .ink-reveal { animation: ink-rise .8s ease both; }
-
-    @keyframes ink-rise { from { opacity: 0; transform: translateY(9px); filter: blur(2px); } to { opacity: 1; transform: translateY(0); filter: blur(0); } }
-    @keyframes seal-break { 0% { transform: rotate(0) scale(1); } 35% { transform: rotate(10deg) scale(1.12); } 100% { transform: rotate(-18deg) scale(.65); opacity: 0; } }
-    @keyframes curtain-in { from { opacity: 0; } to { opacity: 1; } }
-    @keyframes draw-map { to { stroke-dashoffset: 0; } }
-
-    /* Direção de arte das duas casas: ouro da Lufa-Lufa e esmeralda/prata da Sonserina. */
-    [data-theme="sonserina"] body {
-      background:
-        radial-gradient(ellipse at 50% -14%, rgba(75,128,143,.19), transparent 52%),
-        radial-gradient(ellipse at 12% 44%, rgba(30,72,57,.28), transparent 54%),
-        linear-gradient(180deg, #0b100e 0%, #0d1713 55%, #09100e 100%);
+    .story-overlay.is-open { background:rgba(12,18,15,.62); visibility:visible; pointer-events:auto; }
+    .story-scrim { border:0; background:transparent; cursor:pointer; }
+    .story-drawer {
+      height:100%; overflow-y:auto; padding:clamp(28px,5vw,58px);
+      color:#1F1E1C; background:#F5F2EB;
+      transform:translateX(100%); transition:transform .5s cubic-bezier(.2,.7,.2,1);
     }
-    [data-theme="lufa-lufa"] body {
-      background-color: var(--page);
-      background-image:
-        radial-gradient(ellipse at 12% 10%, rgba(255,255,255,.52), transparent 48%),
-        radial-gradient(circle at 1px 1px, rgba(117,82,34,.075) .7px, transparent .9px),
-        repeating-linear-gradient(0deg, transparent 0 7px, rgba(110,78,34,.028) 7px 8px);
-      background-size: auto, 17px 17px, auto;
+    .story-overlay.is-open .story-drawer { transform:translateX(0); }
+    .drawer-close {
+      display:block; margin:0 0 52px auto; border:0; background:transparent; color:#5F625C;
+      font:9px var(--font-meta); letter-spacing:.1em; text-transform:uppercase; cursor:pointer;
     }
-    html { scroll-padding-top: 100px; }
-    section { scroll-margin-top: 100px; }
-    .display-title em { font-style: normal; }
-    .house-text--lufa { color: var(--lufa-gold); }
-    .house-text--sonserina { color: var(--sonserina-emerald); }
-    .main-nav a { display: inline-flex; min-height: 44px; align-items: center; }
-    .theme-switch button { min-height: 44px; }
-    .profile-top { min-height: 78px; }
-    .house-heading { display: flex; align-items: center; gap: 18px; }
-    .house-sigil {
-      display: inline-block;
-      width: 42px; height: 49px; flex: 0 0 auto;
-      clip-path: polygon(50% 0, 94% 15%, 86% 70%, 50% 100%, 14% 70%, 6% 15%);
-      background: linear-gradient(90deg, var(--lufa-gold) 0 50%, var(--sonserina-emerald) 50% 100%);
-      filter: drop-shadow(0 4px 5px var(--shadow));
-      position: relative;
+    .story-drawer .meta { color:#8A652E; }
+    .story-drawer h2 { margin:13px 0 18px; font:400 clamp(40px,6vw,58px)/.98 var(--font-display); }
+    .drawer-lead { color:#5F5B52; font:italic 21px/1.4 var(--font-display); }
+    .drawer-columns { display:grid; gap:24px; margin-top:34px; }
+    .drawer-column { padding-top:15px; border-top:1px solid rgba(31,30,28,.2); }
+    .drawer-column h3 { margin:0 0 8px; color:#77511E; font:8px var(--font-meta); letter-spacing:.12em; text-transform:uppercase; }
+    .drawer-column p { margin:0; color:#4F4D47; font:19px/1.5 var(--font-display); }
+    .access-gate {
+      position:fixed; inset:0; z-index:999; display:grid; place-items:center;
+      padding:30px; color:var(--gate-ink); background:var(--gate-bg);
+      transition:opacity .75s ease,visibility .75s ease;
     }
-    .house-sigil::after {
-      content: ""; position: absolute; inset: 5px;
-      clip-path: polygon(50% 0, 94% 15%, 86% 70%, 50% 100%, 14% 70%, 6% 15%);
-      border: 1px solid var(--serpent-silver);
-      background: linear-gradient(90deg, rgba(20,18,13,.16) 0 50%, rgba(10,20,16,.16) 50% 100%);
+    .access-gate::before { content:""; position:absolute; inset:16px; border:1px solid var(--gate-line); pointer-events:none; }
+    .access-gate.is-unlocked { opacity:0; visibility:hidden; pointer-events:none; }
+    .gate-inner { width:min(100%,620px); padding:30px 0; text-align:center; }
+    .gate-mark {
+      display:flex; justify-content:center; align-items:center; gap:12px;
+      margin-bottom:30px; color:var(--accent-ink); font:9px var(--font-meta);
+      letter-spacing:.16em; text-transform:uppercase;
     }
-    .house-label--lufa { color: var(--lufa-gold); }
-    .house-label--sonserina { color: var(--sonserina-emerald); }
-    .profile--lufa .tag { border-color: color-mix(in srgb, var(--lufa-gold) 42%, transparent); }
-    .profile--sonserina .tag { border-color: color-mix(in srgb, var(--sonserina-emerald) 42%, transparent); }
-    .hero-portrait--lufa .portrait-button { border-color: var(--lufa-gold); }
-    .hero-portrait--sonserina .portrait-button { border-color: var(--sonserina-emerald); }
-    .hero-portrait--lufa .portrait-label { color: var(--lufa-gold); }
-    .hero-portrait--sonserina .portrait-label { color: var(--sonserina-emerald); }
-    .hero-portrait--sonserina .portrait-button::before,
-    .hero-portrait--sonserina .portrait-button::after { border-color: var(--sonserina-emerald); }
-    .hero-portrait--lufa .portrait-button::before,
-    .hero-portrait--lufa .portrait-button::after { border-color: var(--lufa-gold); }
-    .truth-card {
-      border-color: var(--serpent-silver);
-      box-shadow: inset 0 0 0 5px var(--surface), inset 0 0 0 6px color-mix(in srgb, var(--sonserina-emerald) 40%, transparent);
+    .gate-mark::before,.gate-mark::after { content:""; width:34px; height:1px; background:var(--silver); }
+    .gate-title { margin:0 auto 16px; font:400 clamp(43px,7vw,72px)/.95 var(--font-display); }
+    .gate-copy { max-width:37ch; margin:0 auto; color:var(--gate-muted); font-size:14px; }
+    .gate-countdown {
+      display:grid; grid-template-columns:repeat(4,1fr); gap:10px;
+      max-width:520px; margin:44px auto 25px;
     }
-    .truth-card:hover { border-color: var(--sonserina-emerald); }
-    .truth-index { color: var(--sonserina-emerald); }
-    .chapter {
-      display: block; max-width: 850px; padding: 0 0 34px;
-      border-bottom: 1px solid var(--line);
-    }
-    .chapter.reverse { margin-left: auto; }
-    .chapter.reverse > div { text-align: right; }
-    .chapter.reverse p { margin-left: auto; }
-    .chapter-number { color: var(--accent-soft); }
-    .letter-aside-seal {
-      display: flex; align-items: center; gap: 18px;
-      margin-top: 34px; color: var(--muted); font: 9px var(--font-title);
-      letter-spacing: .15em; text-transform: uppercase;
-    }
-    .letter-aside-seal .house-sigil { width: 38px; height: 45px; }
-    .letter-paper > * { position: relative; z-index: 1; }
-    .letter-paper::before, .letter-paper::after { z-index: 0; }
-    .letter-sealed .eyebrow { color: #74552b; }
-    .memory-grid { grid-template-columns: repeat(3, minmax(0,1fr)); gap: clamp(16px,3vw,28px); }
-    .memory-caption { min-height: 44px; }
-
-    .memory-kind { pointer-events: none; user-select: none; }
-    .memory-frame:active { transform: scale(.985); }
-    .portrait-button img { background: rgba(0,0,0,.08); }
-    #stardust { z-index: 0; }
-    .hero-grid { position: relative; z-index: 1; }
-    .spell-curtain { z-index: 70; }
-    .spell-curtain[aria-hidden="true"] { visibility: hidden; }
-    .spell-curtain.is-open[aria-hidden="false"] { visibility: visible; }
-    .skip-link { z-index: 100; }
-    @media (max-width: 900px) {
-      .header-inner { gap: 14px; }
-      .main-nav { gap: 10px; }
-      .main-nav a { font-size: 8px; letter-spacing: .07em; }
-    }
-    @media (max-width: 720px) {
-      html { scroll-padding-top: 126px; }
-      section { scroll-margin-top: 126px; }
-      .header-inner { width: min(100% - 28px,var(--page-width)); min-height: 0; }
-      .main-nav { min-height: 44px; }
-      .main-nav a { flex: 0 0 auto; }
-      .hero { min-height: auto; }
-      .chapter.reverse { margin-left: 0; }
-      .chapter.reverse > div { text-align: left; }
-      .chapter.reverse p { margin-left: 0; }
-      .memory-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
-      .profile-top { min-height: 68px; }
-    }
-    @media (max-width: 380px) {
-      .header-inner { column-gap: 8px; }
-      .brand { font-size: 10px; }
-      .theme-switch button { padding: 0 8px; font-size: 8px; }
-      .memory-grid { gap: 14px 10px; }
-      .memory-frame { padding: 6px; }
-      .letter-paper { padding: 32px 20px; }
-    }
-    @media (prefers-reduced-motion: reduce) {
-      #stardust { display: none; }
-      .page-shell, .portrait-button, .memory-frame, .truth-card { transition: none !important; }
-    }
-
-    @media (max-width: 900px) {
-      .main-nav { gap: 13px; }
-      .main-nav a { font-size: 9px; }
-      .hero-grid { grid-template-columns: minmax(0,1.05fr) minmax(260px,.95fr); gap: 35px; }
-      .memory-grid { grid-template-columns: repeat(3,minmax(0,1fr)); }
-    }
-    @media (max-width: 720px) {
-      .header-inner { width: min(100% - 28px,var(--page-width)); min-height: 70px; flex-wrap: wrap; padding: 12px 0; }
-      .brand { font-size: 13px; }
-      .main-nav { order: 3; width: 100%; justify-content: space-between; overflow-x: auto; padding: 5px 0 2px; }
-      .main-nav a { white-space: nowrap; font-size: 8px; }
-      .theme-switch button { min-height: 32px; padding: 0 9px; font-size: 9px; }
-      main { width: min(100% - 34px,var(--page-width)); }
-      section { padding: 76px 0; }
-      .hero { min-height: 0; padding-top: 72px; }
-      .hero-grid { grid-template-columns: 1fr; gap: 45px; }
-      .display-title { max-width: 620px; font-size: clamp(39px,11vw,58px); }
-      .hero-copy { font-size: 21px; }
-      .hero-portraits { width: min(100%,470px); margin: 0 auto; }
-      .hero-portrait:nth-child(2) { margin-top: 34px; }
-      .portrait-button img { aspect-ratio: 4/4.5; }
-      .profiles { grid-template-columns: 1fr; }
-      .profile,.profile + .profile { padding: 28px 0; border-left: 0; }
-      .profile + .profile { border-top: 1px solid var(--line); }
-      .duo-note { grid-template-columns: 1fr; gap: 14px; }
-      .duo-note p { font-size: 21px; }
-      .chapter,.chapter.reverse { grid-template-columns: 1fr; gap: 22px; }
-      .chapter.reverse .chapter-art { order: 0; }
-      .chapter-art,.chapter.reverse .chapter-art { justify-self: start; max-width: min(100%,330px); }
-      .truth-grid { grid-template-columns: 1fr; gap: 14px; }
-      .truth-card,.truth-card-inner { min-height: 190px; }
-      .memory-grid { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 16px 12px; }
-      .memory-frame { padding: 7px; }
-      .memory-caption { font-size: 16px; }
-      .letter-layout { grid-template-columns: 1fr; gap: 32px; }
-      .letter-aside .art-frame { width: 150px; margin-top: 18px; }
-      .letter-paper { padding: 34px 25px; }
-      .letter-sealed { min-height: 300px; }
-    }
-    @media (max-width: 380px) {
-      .brand { font-size: 11px; }
-      .theme-switch button { padding: 0 7px; font-size: 8px; }
-      .memory-grid { gap: 14px 9px; }
-      .memory-frame { padding: 5px; }
-      .hero-actions { align-items: stretch; flex-direction: column; }
-      .hero-actions .btn { width: 100%; }
-    }
-    @media (prefers-reduced-motion: reduce) {
-      *,*::before,*::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
-      #stardust { display: none; }
-    }
-  
-    /* Ajustes de contraste, navegação e foco visual em telas pequenas. */
-    [data-theme="lufa-lufa"] { --accent-soft: #8c5808; }
-    .house-heading h3 { margin-bottom: 0; }
-    .profile--lufa .house-sigil { outline: 1px solid color-mix(in srgb, var(--lufa-gold) 48%, transparent); }
-    .profile--sonserina .house-sigil { outline: 1px solid color-mix(in srgb, var(--serpent-silver) 56%, transparent); }
-    .letter-aside-seal .chapter-kicker { color: var(--muted); }
-    .memory-caption-text { cursor: text; }
-    .memory-frame, .portrait-button, .truth-card, .wax-seal, .btn, .theme-switch button {
-      -webkit-tap-highlight-color: transparent;
-    }
-    @media (max-width: 720px) {
-      .site-header .header-inner {
-        display: grid;
-        grid-template-columns: minmax(0,1fr) auto;
-        grid-template-areas: "brand theme" "nav nav";
-        align-items: center;
-        justify-content: initial;
-        gap: 6px 10px;
-        min-height: 0;
-        padding: 10px 0;
-      }
-      .brand {
-        grid-area: brand;
-        min-width: 0;
-        white-space: normal;
-        font-size: 12px;
-        line-height: 1.25;
-      }
-      .brand small { font-size: 8px; letter-spacing: .12em; }
-      .theme-switch { grid-area: theme; }
-      .theme-switch button { min-height: 44px; padding: 0 10px; font-size: 9px; }
-      .main-nav {
-        grid-area: nav;
-        order: initial;
-        width: 100%;
-        min-height: 44px;
-        justify-content: space-between;
-        gap: 16px;
-        overflow-x: auto;
-        padding: 0;
-        scrollbar-width: none;
-      }
-      .main-nav::-webkit-scrollbar { display: none; }
-      .main-nav a { min-height: 44px; flex: 0 0 auto; font-size: 9px; }
-      html { scroll-padding-top: 132px; }
-      section { scroll-margin-top: 132px; }
-    }
-    @media (max-width: 380px) {
-      .brand { font-size: 11px; }
-      .theme-switch button { min-height: 44px; padding: 0 8px; font-size: 8px; }
-      html { scroll-padding-top: 132px; }
-      section { scroll-margin-top: 132px; }
-    }
-
-  
-    .portrait-button, .memory-frame { margin: 0; cursor: default; }
-    .portrait-button:hover, .memory-frame:hover { transform: none; }
-    .memory-item { min-width: 0; margin: 0; }
-    .memory-grid {
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      max-width: 820px;
-      margin: 0 auto;
-      gap: clamp(18px, 3vw, 30px);
-    }
-    .memory-frame { padding: 10px; }
-    .memory-frame img { width: 100%; aspect-ratio: 4/5; object-fit: cover; background: #171d1a; }
-    .memory-caption { min-height: 0; padding: 14px 5px 0; color: var(--muted); font-size: 19px; outline: none; }
-    .memory-kind { pointer-events: none; user-select: none; }
-    .spell-content { display:flex; flex-direction:column; align-items:center; gap:6px; }
-    .spell-content .btn { margin-top:26px; min-width:180px; min-height:50px; }
-    @media (hover:hover) {
-      .portrait-button:hover, .memory-frame:hover {
-        transform:translateY(-4px); border-color:var(--accent); box-shadow:0 22px 42px var(--shadow);
-      }
-    }
-    @media (max-width:520px) {
-      .memory-grid { grid-template-columns:1fr; max-width:420px; }
-      .memory-caption { font-size:18px; }
-    }
-
-  
-    /* Tela de espera para a liberação programada do presente. */
-    body.is-access-locked { overflow: hidden; }
+    .gate-unit { padding:18px 8px; border-top:1px solid var(--gate-line); border-bottom:1px solid var(--gate-line); }
+    .gate-number { display:block; font:400 clamp(30px,5vw,43px)/1 var(--font-display); font-variant-numeric:tabular-nums; }
+    .gate-label { display:block; margin-top:9px; color:var(--gate-muted); font:8px var(--font-meta); letter-spacing:.12em; text-transform:uppercase; }
+    .gate-date { color:var(--gate-muted); font:9px var(--font-meta); letter-spacing:.12em; text-transform:uppercase; }
+    .gate-footer { margin:30px 0 0; color:var(--gate-muted); font:italic 19px var(--font-display); }
+    body.is-access-locked { overflow:hidden; }
     body.is-access-locked > .skip-link,
     body.is-access-locked > .site-header,
     body.is-access-locked > .page-shell,
-    body.is-access-locked > #spell-curtain,
-    body.is-access-locked > #toast {
-      visibility: hidden;
-      pointer-events: none;
+    body.is-access-locked > .story-overlay { visibility:hidden; pointer-events:none; }
+    @keyframes reveal { from { opacity:0; transform:translateY(8px); } to { opacity:1; transform:translateY(0); } }
+
+    @media (max-width: 980px) {
+      .header-inner { grid-template-columns:1fr auto; gap:12px 20px; padding:12px 0; }
+      .main-nav { grid-row:2; grid-column:1 / -1; justify-content:center; order:3; }
+      .mode-switch { grid-column:2; grid-row:1; }
+      .hero-stage { min-height:550px; }
+      .person-card { grid-template-columns:.8fr 1fr; }
+      .timeline-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
     }
-    #access-gate {
-      position: fixed;
-      inset: 0;
-      z-index: 9999;
-      display: grid;
-      place-items: center;
-      min-height: 100svh;
-      padding: clamp(24px, 6vw, 64px);
-      overflow-y: auto;
-      color: #f1eadb;
-      text-align: center;
-      background:
-        radial-gradient(ellipse at 50% 8%, rgba(187,155,99,.12), transparent 48%),
-        linear-gradient(145deg, #171b18 0%, #0d100e 54%, #181b17 100%);
-      opacity: 1;
-      visibility: visible;
-      transition: opacity .8s ease, visibility .8s ease;
+    @media (max-width: 680px) {
+      html { scroll-padding-top:125px; }
+      main { width:calc(100% - 34px); }
+      .header-inner { width:calc(100% - 34px); grid-template-columns:1fr auto; gap:8px; }
+      .wordmark strong { font-size:19px; }
+      .wordmark span { font-size:7px; }
+      .mode-switch button { min-height:38px; padding:0 9px; font-size:8px; }
+      .main-nav { justify-content:space-between; gap:14px; overflow-x:auto; }
+      .main-nav a { font-size:8px; min-height:40px; white-space:nowrap; }
+      section { padding:78px 0; scroll-margin-top:125px; }
+      .hero { padding:22px 0 72px; }
+      .hero-topline { align-items:flex-start; }
+      .hero-topline .meta { font-size:7px; }
+      .hero-stage { min-height:570px; grid-template-columns:1fr 1fr; }
+      .hero-half img { min-height:570px; }
+      .hero-half-label { left:12px; bottom:13px; font-size:7px; }
+      .hero-half-label small { font-size:11px; }
+      .hero-center { width:88%; padding:25px 18px; }
+      .hero-center h1 { font-size:clamp(39px,10vw,54px); }
+      .hero-center p { font-size:17px; }
+      .hero-bottom { align-items:flex-start; }
+      .hero-bottom .meta { font-size:7px; }
+      .section-head { grid-template-columns:1fr; gap:14px; margin-bottom:32px; }
+      .section-head h2 { font-size:48px; }
+      .manifesto { grid-template-columns:1fr; gap:25px; }
+      .manifesto-title { position:static; }
+      .manifesto-title h2 { font-size:47px; }
+      .manifesto-copy p { font-size:23px; }
+      .reading-row { grid-template-columns:1fr; gap:4px; }
+      .people-grid { grid-template-columns:1fr; }
+      .person-card { min-height:0; grid-template-columns:minmax(112px,.72fr) 1fr; }
+      .person-visual { padding:9px; min-height:240px; }
+      .person-visual img { max-height:230px; }
+      .person-info { padding:18px 16px; }
+      .person-info h3 { font-size:36px; }
+      .person-info p { font-size:12px; }
+      .archive-intro { margin:0 0 24px; }
+      .timeline-grid { grid-template-columns:1fr 1fr; gap:10px; }
+      .timeline-image,.timeline-art { min-height:140px; height:140px; }
+      .timeline-image img { height:140px; }
+      .timeline-copy { padding:14px 12px 16px; }
+      .timeline-copy h3 { font-size:21px; }
+      .timeline-copy p { min-height:72px; font-size:11px; }
+      .case-layout { grid-template-columns:1fr; gap:26px; }
+      .case-intro h2 { max-width:12ch; font-size:48px; }
+      .scenario-result { grid-template-columns:1fr; }
+      .scenario-side { padding:20px 0; }
+      .scenario-side + .scenario-side { padding:20px 0; border-left:0; border-top:1px solid var(--line); }
+      .curation { grid-template-columns:1fr; }
+      .curation-photo,.curation-photo img { min-height:270px; }
+      .ritual { grid-template-columns:1fr; gap:22px; }
+      .ritual-intro h2 { font-size:48px; }
+      .letter-card { padding:35px 25px; }
+      .footer { padding:56px 22px 26px; }
+      .footer-bottom { flex-direction:column; gap:8px; }
+      .story-overlay { grid-template-columns:0 minmax(0,1fr); }
+      .story-scrim { width:0; }
+      .story-drawer { padding:30px 24px; }
     }
-    #access-gate::before {
-      content: "";
-      position: absolute;
-      inset: 16px;
-      border: 1px solid rgba(213,190,145,.32);
-      pointer-events: none;
-    }
-    #access-gate::after {
-      content: "";
-      position: absolute;
-      inset: 23px;
-      border: 1px solid rgba(213,190,145,.12);
-      pointer-events: none;
-    }
-    #access-gate.is-unlocked {
-      opacity: 0;
-      visibility: hidden;
-      pointer-events: none;
-    }
-    .gate-content {
-      position: relative;
-      z-index: 1;
-      width: min(100%, 640px);
-      margin: auto;
-      padding: 40px 0;
-    }
-    .gate-kicker {
-      margin: 0 0 22px;
-      color: #cbb68e;
-      font: 10px/1.5 var(--font-title);
-      letter-spacing: .24em;
-      text-transform: uppercase;
-    }
-    .gate-rule {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 13px;
-      margin: 0 auto 28px;
-      color: #c7a66d;
-    }
-    .gate-rule::before, .gate-rule::after {
-      content: "";
-      width: min(18vw, 88px);
-      height: 1px;
-      background: linear-gradient(90deg, transparent, rgba(199,166,109,.7));
-    }
-    .gate-rule::after { transform: scaleX(-1); }
-    .gate-rule span {
-      width: 7px;
-      height: 7px;
-      border: 1px solid currentColor;
-      transform: rotate(45deg);
-    }
-    .gate-title {
-      max-width: 580px;
-      margin: 0 auto 17px;
-      color: #f2eadb;
-      font: 500 clamp(32px, 6vw, 53px)/1.15 var(--font-title);
-      letter-spacing: -.025em;
-      text-wrap: balance;
-    }
-    .gate-description {
-      max-width: 38ch;
-      margin: 0 auto;
-      color: #c7c0b2;
-      font: 400 clamp(19px, 2.7vw, 23px)/1.5 var(--font-body);
-    }
-    .gate-countdown {
-      display: grid;
-      grid-template-columns: repeat(4, minmax(0,1fr));
-      gap: clamp(8px, 2vw, 18px);
-      max-width: 540px;
-      margin: 42px auto 28px;
-    }
-    .gate-unit {
-      min-width: 0;
-      padding: 17px 8px 15px;
-      border-top: 1px solid rgba(199,166,109,.48);
-      border-bottom: 1px solid rgba(199,166,109,.22);
-      background: rgba(255,255,255,.025);
-    }
-    .gate-number {
-      display: block;
-      color: #f1dfb8;
-      font: 500 clamp(27px, 5vw, 42px)/1.1 var(--font-title);
-      font-variant-numeric: tabular-nums;
-    }
-    .gate-label {
-      display: block;
-      margin-top: 9px;
-      color: #bdb4a4;
-      font: 9px/1.4 var(--font-title);
-      letter-spacing: .13em;
-      text-transform: uppercase;
-    }
-    .gate-date {
-      margin: 0;
-      color: #d7c9ad;
-      font: 12px/1.7 var(--font-title);
-      letter-spacing: .1em;
-      text-transform: uppercase;
-    }
-    .gate-footer {
-      margin: 34px 0 0;
-      color: #958c7e;
-      font: italic 17px/1.5 var(--font-body);
-    }
-    @media (max-width: 420px) {
-      #access-gate { padding: 28px 23px; }
-      #access-gate::before { inset: 10px; }
-      #access-gate::after { inset: 16px; }
-      .gate-countdown { gap: 6px; margin-top: 32px; }
-      .gate-unit { padding: 14px 3px 12px; }
-      .gate-label { font-size: 8px; letter-spacing: .08em; }
-      .gate-date { font-size: 10px; }
+    @media (max-width: 390px) {
+      .mode-switch button { padding:0 7px; letter-spacing:-.03em; }
+      .hero-stage { min-height:535px; }
+      .hero-half img { min-height:535px; }
+      .person-card { grid-template-columns:105px 1fr; }
+      .person-info { padding:16px 13px; }
+      .person-tags { gap:5px; }
+      .person-tags span { font-size:7px; padding:4px 6px; }
+      .timeline-grid { grid-template-columns:1fr; }
+      .timeline-image,.timeline-art { min-height:160px; height:160px; }
+      .timeline-image img { height:160px; }
     }
     @media (prefers-reduced-motion: reduce) {
-      #access-gate { transition: none; }
+      *,*::before,*::after { scroll-behavior:auto !important; animation-duration:.01ms !important; animation-iteration-count:1 !important; transition-duration:.01ms !important; }
     }
-
   </style>
 </head>
 <body class="is-access-locked">
-  <section id="access-gate" aria-labelledby="gate-title">
-    <div class="gate-content">
-      <p class="gate-kicker">Uma surpresa preparada com carinho</p>
-      <div class="gate-rule" aria-hidden="true"><span></span></div>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+  <section class="access-gate" id="access-gate" aria-labelledby="gate-title">
+    <div class="gate-inner">
+      <p class="gate-mark">Uma surpresa preparada com carinho</p>
       <h1 class="gate-title" id="gate-title">Um presente para você, Juninho.</h1>
-      <p class="gate-description">Ainda não é hora de abrir. Esta página estará disponível no momento combinado.</p>
+      <p class="gate-copy">Ainda não é hora de abrir. Esta página estará disponível no momento combinado.</p>
       <div class="gate-countdown" aria-label="Contagem regressiva para a abertura">
         <div class="gate-unit"><span class="gate-number" id="gate-days">00</span><span class="gate-label">Dias</span></div>
         <div class="gate-unit"><span class="gate-number" id="gate-hours">00</span><span class="gate-label">Horas</span></div>
@@ -858,199 +534,223 @@
     </div>
   </section>
 
-  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
   <header class="site-header">
     <div class="header-inner">
-      <a class="brand" href="#inicio">Lufa-Lufa &amp; Sonserina<small>Um arquivo de amizade</small></a>
+      <a class="wordmark" href="#inicio" aria-label="Prata e Mel, início">
+        <strong>PRATA &amp; MEL</strong>
+        <span>Notas sobre uma aliança improvável</span>
+      </a>
       <nav class="main-nav" aria-label="Navegação principal">
-        <a href="#dupla">A Dupla</a>
-        <a href="#capitulos">Capítulos</a>
-        <a href="#retratos">Retratos</a>
-        <a href="#carta">A Carta</a>
+        <a href="#tese">A Tese</a>
+        <a href="#os-dois">Os Dois</a>
+        <a href="#arquivo">Arquivo</a>
+        <a href="#ritual">Ritual</a>
       </nav>
-      <div class="theme-switch" role="group" aria-label="Alternar salão comunal">
-        <button type="button" data-theme-choice="sonserina" aria-pressed="true">Sonserina</button>
-        <button type="button" data-theme-choice="lufa-lufa" aria-pressed="false">Lufa-Lufa</button>
+      <div class="mode-switch" role="group" aria-label="Alternar atmosfera visual">
+        <button type="button" data-mode="estufa" aria-pressed="true">Estufa</button>
+        <button type="button" data-mode="lago-negro" aria-pressed="false">Lago Negro</button>
       </div>
     </div>
   </header>
 
   <div class="page-shell" id="conteudo">
     <main>
-      <section class="hero" id="inicio" aria-labelledby="hero-title">
-        <canvas id="stardust" aria-hidden="true"></canvas>
-        <div class="hero-grid">
+      <section class="hero" id="inicio">
+        <div class="hero-topline">
+          <span class="meta">Um arquivo de amizade · Edição especial</span>
+          <span class="meta">Nicko + Juninho</span>
+        </div>
+        <div class="hero-stage">
+          <figure class="hero-half hero-half--silver">
+            <img src="img/memoria-retrato.jpg" alt="Um registro fotográfico guardado no arquivo" width="1536" height="1024" fetchpriority="high">
+            <figcaption class="hero-half-label">Prata<small>Precisão &amp; vidro</small></figcaption>
+          </figure>
+          <figure class="hero-half hero-half--honey">
+            <img src="img/memoria-amizade.jpg" alt="Uma fotografia compartilhada por Nicko e Juninho" width="1536" height="1024" fetchpriority="high">
+            <figcaption class="hero-half-label">Mel<small>Calor &amp; cerâmica</small></figcaption>
+          </figure>
+          <div class="hero-center">
+            <span class="meta">Duas formas de olhar o mundo</span>
+            <h1>A mente que enxerga o atalho. O coração que lembra por que vale a pena <em>chegar.</em></h1>
+            <p>Uma amizade feita de diferenças, conversas e da escolha de continuar por perto.</p>
+          </div>
+        </div>
+        <div class="hero-bottom">
+          <span class="meta">O começo: encontros na porta</span>
+          <a class="scroll-cue meta" href="#tese">Role para continuar</a>
+        </div>
+      </section>
+
+      <div class="hairline"></div>
+
+      <section id="tese">
+        <div class="manifesto">
+          <div class="manifesto-title">
+            <span class="meta">01 / A tese</span>
+            <h2>Por que funciona.</h2>
+          </div>
+          <div class="manifesto-copy">
+            <p>Nem toda parceria nasce da semelhança. Às vezes, o que aproxima duas pessoas é justamente a maneira diferente como cada uma enxerga o caminho.</p>
+            <p>Um pouco de estratégia ajuda a escolher a direção. Um pouco de afeto lembra o motivo de seguir. Quando uma perspectiva encontra a outra, o que parecia contraste vira equilíbrio.</p>
+            <p>E talvez seja isso que sustenta a história: não precisar pensar igual para continuar escolhendo conversar, compreender e cuidar do vínculo.</p>
+            <dl class="reading-table">
+              <div class="reading-row"><dt>Quando aparece uma diferença</dt><dd>Vocês conversam, tentam compreender e procuram resolver.</dd></div>
+              <div class="reading-row"><dt>O que traz leveza</dt><dd>O humor, a espontaneidade e aquela risada que muda o clima.</dd></div>
+              <div class="reading-row"><dt>O que oferece presença</dt><dd>O abraço, a voz tranquila e a atenção aos pequenos gestos.</dd></div>
+              <div class="reading-row"><dt>O que permanece</dt><dd>Uma parceria que não precisa ser feita de pessoas iguais.</dd></div>
+            </dl>
+          </div>
+        </div>
+      </section>
+
+      <div class="hairline"></div>
+
+      <section id="os-dois">
+        <div class="section-head">
           <div>
-            <span class="eyebrow">Arquivo de Amizade · Edição Especial</span>
-            <h1 class="display-title" id="hero-title">Entre a lealdade da <em class="house-text house-text--lufa">Lufa-Lufa</em> e a calma que engana da <em class="house-text house-text--sonserina">Sonserina</em>.</h1>
-            <p class="hero-copy">Um registro literário e visual da nossa história — de onde tudo começou na porta, entre amigos em comum, até o laço que construímos mesmo sendo de casas diferentes.</p>
-            <div class="hero-actions">
-              <button class="btn" id="open-map" type="button">Juro solenemente não fazer nada de bom <span aria-hidden="true">→</span></button>
-            </div>
-            <p class="hero-note"><span>Registro nº 01</span> · Algumas amizades parecem ter sido escritas muito antes do primeiro encontro.</p>
+            <p class="meta">02 / Os dois</p>
+            <h2>Temperamentos diferentes.<br>Presença compartilhada.</h2>
           </div>
-          <div class="hero-portraits" aria-label="Retratos dos dois amigos">
-            <div class="hero-portrait hero-portrait--lufa">
-              <figure class="portrait-button">
-                <img src="img/nicko-lufa-lufa.png" alt="Chibi de Nicko com as cores e símbolos da Lufa-Lufa" width="1024" height="1024" fetchpriority="high" decoding="async">
-                <figcaption class="portrait-label">Nicko<small>Lufa-Lufa</small></figcaption>
-              </figure>
+          <p>Sem rótulos prontos: duas maneiras próprias de estar no mundo, encontrando um ritmo em comum.</p>
+        </div>
+        <div class="people-grid">
+          <article class="person-card person-card--nicko">
+            <div class="person-visual">
+              <img src="img/nicko-lufa-lufa.png" alt="Ilustração de Nicko" width="1024" height="1024" loading="lazy" decoding="async">
             </div>
-            <div class="hero-portrait hero-portrait--sonserina">
-              <figure class="portrait-button">
-                <img src="img/juninho-sonserina.png" alt="Chibi de Juninho com as cores e símbolos da Sonserina" width="1024" height="1024" loading="eager" decoding="async">
-                <figcaption class="portrait-label">Juninho<small>Sonserina</small></figcaption>
-              </figure>
+            <div class="person-info">
+              <span class="meta">Mel · Calor &amp; cerâmica</span>
+              <h3>Nicko</h3>
+              <p>Lealdade, paciência e coração aberto. Alguém que valoriza a presença verdadeira, cuida dos detalhes e acredita que uma conversa sincera pode reconstruir pontes.</p>
+              <div class="person-tags"><span>Lealdade</span><span>Acolhimento</span><span>Cuidado</span></div>
+            </div>
+          </article>
+          <article class="person-card person-card--juninho">
+            <div class="person-visual">
+              <img src="img/juninho-sonserina.png" alt="Ilustração de Juninho" width="1024" height="1024" loading="lazy" decoding="async">
+            </div>
+            <div class="person-info">
+              <span class="meta">Prata · Precisão &amp; vidro</span>
+              <h3>Juninho</h3>
+              <p>Uma calma que engana, um lado divertido que aparece na convivência e a maturidade de reconhecer quando a vida pede seriedade. Uma presença que fica na memória.</p>
+              <div class="person-tags"><span>Serenidade</span><span>Humor</span><span>Parceria</span></div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <div class="hairline"></div>
+
+      <section id="arquivo">
+        <div class="section-head">
+          <div>
+            <p class="meta">03 / O arquivo</p>
+            <h2>Quatro momentos.<br>Uma história em movimento.</h2>
+          </div>
+          <p>Abra cada registro para ver o que ficou guardado. O arquivo conta apenas o que já faz parte da história de vocês.</p>
+        </div>
+        <p class="archive-intro">Os relatos são apresentados pelo olhar de Nicko e pelo retrato que ele guarda de Juninho — sem inventar lembranças ou falas.</p>
+        <div class="timeline-grid">
+          <button class="timeline-card" type="button" data-story="encontro" aria-label="Abrir registro 01, O encontro na porta">
+            <div class="timeline-image"><img src="img/memoria-amizade.jpg" alt="" width="1536" height="1024" loading="lazy"></div>
+            <div class="timeline-copy"><span class="meta">01 / O começo</span><h3>O encontro na porta</h3><p>Amigos em comum, encontros cotidianos e uma conexão que começou sem roteiro.</p><span class="timeline-open">Abrir registro ↗</span></div>
+          </button>
+          <button class="timeline-card" type="button" data-story="convivencia" aria-label="Abrir registro 02, A convivência">
+            <div class="timeline-art timeline-art--silver"><span>02</span></div>
+            <div class="timeline-copy"><span class="meta">02 / A convivência</span><h3>A calma que engana</h3><p>O primeiro olhar dá lugar a um jeito divertido, sem perder a seriedade na hora certa.</p><span class="timeline-open">Abrir registro ↗</span></div>
+          </button>
+          <button class="timeline-card" type="button" data-story="diferencas" aria-label="Abrir registro 03, Diferenças e reencontros">
+            <div class="timeline-art timeline-art--honey"><span>03</span></div>
+            <div class="timeline-copy"><span class="meta">03 / Os ajustes</span><h3>Diferenças e reencontros</h3><p>Nem tudo foi simples. Conversar e resolver se tornou parte da história.</p><span class="timeline-open">Abrir registro ↗</span></div>
+          </button>
+          <button class="timeline-card" type="button" data-story="agora" aria-label="Abrir registro 04, O agora">
+            <div class="timeline-image"><img src="img/memoria-retrato.jpg" alt="" width="1536" height="1024" loading="lazy"></div>
+            <div class="timeline-copy"><span class="meta">04 / O presente</span><h3>O que fica</h3><p>O abraço, a voz suave, a risada bonita e os próximos capítulos pela frente.</p><span class="timeline-open">Abrir registro ↗</span></div>
+          </button>
+        </div>
+      </section>
+
+      <div class="hairline"></div>
+
+      <section id="casos">
+        <div class="case-layout">
+          <div class="case-intro">
+            <span class="meta">04 / Em caso de...</span>
+            <h2>Pequenos testes de convivência.</h2>
+            <p>Não são previsões nem piadas inventadas: são leituras leves de coisas que você já contou sobre vocês.</p>
+          </div>
+          <div class="case-interactive">
+            <div class="scenario-list" role="group" aria-label="Escolha uma situação">
+              <button class="scenario-button" type="button" data-scenario="diferenca" aria-pressed="true">Uma diferença aparece</button>
+              <button class="scenario-button" type="button" data-scenario="leveza" aria-pressed="false">O dia pede leveza</button>
+              <button class="scenario-button" type="button" data-scenario="presenca" aria-pressed="false">Alguém precisa de calma</button>
+            </div>
+            <div class="scenario-result" id="scenario-result" aria-live="polite">
+              <article class="scenario-side">
+                <span class="meta">Nicko / Mel</span>
+                <h3>Ouvir e conversar</h3>
+                <p>Para você, a diferença não precisa ser o fim da conversa. O importante é tentar compreender e encontrar uma maneira de resolver.</p>
+              </article>
+              <article class="scenario-side">
+                <span class="meta">Juninho / Prata</span>
+                <h3>Seriedade na medida</h3>
+                <p>Do jeito que você o descreve, ele sabe equilibrar tranquilidade, diversão e responsabilidade quando o momento pede.</p>
+              </article>
             </div>
           </div>
         </div>
       </section>
 
-      <div class="ornament-divider" aria-hidden="true"><svg viewBox="0 0 58 18"><path d="M2 9h16l5-5 6 5-6 5-5-5m38 0H40l-5-5-6 5 6 5 5-5M29 2l2 7-2 7-2-7z" fill="none" stroke="currentColor" stroke-width=".8"/></svg></div>
+      <div class="hairline"></div>
 
-      <section id="dupla">
-        <div class="section-heading">
-          <span class="chapter-kicker">Seção I · Perfis</span>
-          <h2>Os Protagonistas</h2>
+      <section id="curadoria">
+        <div class="section-head">
+          <div>
+            <p class="meta">05 / Curadoria compartilhada</p>
+            <h2>Coisas que merecem ficar.</h2>
+          </div>
+          <p>Algumas lembranças dispensam legenda longa. Uma fotografia, um gesto e a certeza de que ainda há muita coisa para viver.</p>
         </div>
-        <div class="profiles">
-          <article class="profile profile--lufa">
-            <div class="profile-top">
-              <div class="house-heading"><span class="house-sigil house-sigil--lufa" aria-hidden="true"></span><div><span class="chapter-kicker house-label house-label--lufa">Casa Lufa-Lufa</span><h3>Nicko</h3></div></div>
-            </div>
-            <p>A Lufa-Lufa aparece no jeito de acolher, na atenção aos detalhes e na vontade sincera de fazer quem está por perto se sentir incluído.</p>
-            <div class="tags"><span class="tag">Lealdade</span><span class="tag">Acolhimento</span><span class="tag">Atenção aos detalhes</span></div>
-          </article>
-          <article class="profile profile--sonserina">
-            <div class="profile-top">
-              <div class="house-heading"><span class="house-sigil house-sigil--sonserina" aria-hidden="true"></span><div><span class="chapter-kicker house-label house-label--sonserina">Casa Sonserina</span><h3>Juninho</h3></div></div>
-            </div>
-            <p>Observador, determinado e parceiro. A Sonserina combina com o jeito tranquilo de pensar antes de agir e com a personalidade que aparece quando a conversa ganha intimidade.</p>
-            <div class="tags"><span class="tag">Observador</span><span class="tag">Determinado</span><span class="tag">Parceiro</span></div>
-          </article>
-        </div>
-        <div class="duo-note">
-          <div><span class="chapter-kicker">Síntese</span><h3>Por que essa dupla funciona</h3></div>
-          <p>Lealdade e estratégia têm formas diferentes de aparecer, mas encontram um ponto em comum: a escolha de continuar lado a lado. Uma amizade não precisa de casas iguais para ter o mesmo destino.</p>
-        </div>
-      </section>
-
-      <div class="ornament-divider" aria-hidden="true"><svg viewBox="0 0 58 18"><path d="M2 9h16l5-5 6 5-6 5-5-5m38 0H40l-5-5-6 5 6 5 5-5M29 2l2 7-2 7-2-7z" fill="none" stroke="currentColor" stroke-width=".8"/></svg></div>
-
-      <section id="capitulos">
-        <div class="section-heading">
-          <span class="chapter-kicker">Seção II · Cronologia</span>
-          <h2>Quatro Capítulos da Nossa História</h2>
-        </div>
-        <div class="chapters">
-          <article class="chapter">
-            <div><span class="chapter-number">01</span><h3>O Encontro na Porta</h3><p>Tudo começou de forma despretensiosa, por conta dos amigos que temos em comum e que sempre se reuniam na porta. Entre conversas soltas e encontros do cotidiano, nasceu a conexão que nos trouxe até aqui.</p></div>
-          </article>
-          <div class="ornament-divider" aria-hidden="true"><svg viewBox="0 0 58 18"><path d="M2 9h16l5-5 6 5-6 5-5-5m38 0H40l-5-5-6 5 6 5 5-5M29 2l2 7-2 7-2-7z" fill="none" stroke="currentColor" stroke-width=".8"/></svg></div>
-          <article class="chapter reverse">
-            <div><span class="chapter-number">02</span><h3>A Calma que Engana</h3><p>A primeira impressão não conta a história inteira. Aos poucos, o jeito sereno do Juninho foi dando espaço a um companheiro divertido, que sabe brincar e também reconhecer quando é hora de falar sério.</p></div>
-          </article>
-          <div class="ornament-divider" aria-hidden="true"><svg viewBox="0 0 58 18"><path d="M2 9h16l5-5 6 5-6 5-5-5m38 0H40l-5-5-6 5 6 5 5-5M29 2l2 7-2 7-2-7z" fill="none" stroke="currentColor" stroke-width=".8"/></svg></div>
-          <article class="chapter">
-            <div><span class="chapter-number">03</span><h3>Diferenças e Reencontros</h3><p>Nem tudo foi linha reta. Já tivemos muitas desavenças por sermos diferentes e por momentos de não nos sentirmos tão compreendidos. Ainda assim, a marca da nossa amizade sempre foi a mesma: conversar e resolver.</p></div>
-          </article>
-          <div class="ornament-divider" aria-hidden="true"><svg viewBox="0 0 58 18"><path d="M2 9h16l5-5 6 5-6 5-5-5m38 0H40l-5-5-6 5 6 5 5-5M29 2l2 7-2 7-2-7z" fill="none" stroke="currentColor" stroke-width=".8"/></svg></div>
-          <article class="chapter reverse">
-            <div><span class="chapter-number">04</span><h3>O Porto Seguro</h3><p>O que ficou foi algo maior que os primeiros encontros: uma amizade que atravessa diferenças e merece continuar sendo escrita, com espaço para novos dias, novas histórias e muita parceria.</p></div>
-          </article>
-        </div>
-      </section>
-
-      <div class="ornament-divider" aria-hidden="true"><svg viewBox="0 0 58 18"><path d="M2 9h16l5-5 6 5-6 5-5-5m38 0H40l-5-5-6 5 6 5 5-5M29 2l2 7-2 7-2-7z" fill="none" stroke="currentColor" stroke-width=".8"/></svg></div>
-
-      <section id="verdades">
-        <div class="section-heading">
-          <span class="chapter-kicker">Seção III · Detalhes</span>
-          <h2>Quatro Verdades Sobre o Juninho</h2>
-          <p>Quatro detalhes pequenos que, juntos, fazem o Juninho ser inconfundível.</p>
-        </div>
-        <div class="truth-grid">
-          <button class="truth-card" type="button" aria-expanded="false">
-            <span class="truth-card-inner truth-front"><span class="truth-index">01 · Presença</span><span><span class="truth-title">O abraço</span><span class="truth-hint">Toque para revelar</span></span></span>
-            <span class="truth-card-inner truth-back"><span class="truth-index">01 · O abraço</span><p>Tem abraço que não precisa de explicação. O dele virou uma daquelas lembranças que a gente reconhece antes mesmo de encontrar as palavras.</p><span class="truth-hint">Toque para fechar</span></span>
-          </button>
-          <button class="truth-card" type="button" aria-expanded="false">
-            <span class="truth-card-inner truth-front"><span class="truth-index">02 · Leveza</span><span><span class="truth-title">A risada</span><span class="truth-hint">Toque para revelar</span></span></span>
-            <span class="truth-card-inner truth-back"><span class="truth-index">02 · A risada</span><p>Quando a risada aparece, a conversa ganha outro ritmo. É um daqueles detalhes simples que acabam virando marca registrada.</p><span class="truth-hint">Toque para fechar</span></span>
-          </button>
-          <button class="truth-card" type="button" aria-expanded="false">
-            <span class="truth-card-inner truth-front"><span class="truth-index">03 · Calma</span><span><span class="truth-title">A voz suave</span><span class="truth-hint">Toque para revelar</span></span></span>
-            <span class="truth-card-inner truth-back"><span class="truth-index">03 · A voz suave</span><p>Há vozes que mudam o clima de um momento sem esforço. A dele tem esse jeito tranquilo de fazer a gente desacelerar.</p><span class="truth-hint">Toque para fechar</span></span>
-          </button>
-          <button class="truth-card" type="button" aria-expanded="false">
-            <span class="truth-card-inner truth-front"><span class="truth-index">04 · Equilíbrio</span><span><span class="truth-title">O jeito sério &amp; divertido</span><span class="truth-hint">Toque para revelar</span></span></span>
-            <span class="truth-card-inner truth-back"><span class="truth-index">04 · O jeito sério &amp; divertido</span><p>A primeira impressão é de tranquilidade; a convivência mostra o lado divertido — e a seriedade na hora certa.</p><span class="truth-hint">Toque para fechar</span></span>
-          </button>
-        </div>
-      </section>
-
-      <div class="ornament-divider" aria-hidden="true"><svg viewBox="0 0 58 18"><path d="M2 9h16l5-5 6 5-6 5-5-5m38 0H40l-5-5-6 5 6 5 5-5M29 2l2 7-2 7-2-7z" fill="none" stroke="currentColor" stroke-width=".8"/></svg></div>
-
-      <section id="retratos">
-        <div class="section-heading">
-          <span class="chapter-kicker">Seção IV · Arquivo Fotográfico</span>
-          <h2>Mural de Memórias</h2>
-          <p>Dois registros para guardar a presença, os encontros e a história que continua sendo escrita.</p>
-        </div>
-        <div class="memory-grid" id="memory-grid">
-          <figure class="memory-item">
-            <div class="memory-frame">
-              <img src="img/memoria-amizade.jpg" alt="Nicko e Juninho em um registro juntos" width="1536" height="1024" loading="lazy" decoding="async">
-            </div>
-            <figcaption class="memory-caption">
-              Um registro entre amigos — desses que fazem um dia comum virar lembrança.
-              <span class="memory-kind">Uma fotografia da nossa história</span>
-            </figcaption>
+        <div class="curation">
+          <figure class="curation-photo">
+            <img src="img/memoria-amizade.jpg" alt="Fotografia guardada no arquivo de Nicko e Juninho" width="1536" height="1024" loading="lazy" decoding="async">
+            <figcaption><span class="meta">Registro compartilhado</span><strong>O que começou sem roteiro.</strong></figcaption>
           </figure>
-          <figure class="memory-item">
-            <div class="memory-frame">
-              <img src="img/memoria-retrato.jpg" alt="Retrato espontâneo guardado no arquivo de amizade" width="1536" height="1024" loading="lazy" decoding="async">
-            </div>
-            <figcaption class="memory-caption">
-              Um instante guardado com carinho, para não deixar escapar os detalhes.
-              <span class="memory-kind">Um instante para recordar</span>
-            </figcaption>
-          </figure>
+          <div class="curation-note">
+            <span class="meta">Uma nota à margem</span>
+            <blockquote>“Ainda temos muitos capítulos pela frente.”</blockquote>
+            <p>Não é preciso preencher todas as páginas agora. Algumas das melhores lembranças ainda nem aconteceram.</p>
+          </div>
         </div>
       </section>
 
-      <div class="ornament-divider" aria-hidden="true"><svg viewBox="0 0 58 18"><path d="M2 9h16l5-5 6 5-6 5-5-5m38 0H40l-5-5-6 5 6 5 5-5M29 2l2 7-2 7-2-7z" fill="none" stroke="currentColor" stroke-width=".8"/></svg></div>
+      <div class="hairline"></div>
 
-      <section id="carta">
-        <div class="letter-layout">
-          <aside class="letter-aside">
-            <div class="section-heading">
-              <span class="chapter-kicker">Seção V · Dedicatória</span>
-              <h2>A Carta Final</h2>
-            </div>
-            <p>Uma mensagem escrita para ficar guardada. Rompa o selo e leia com calma.</p>
-            <div class="letter-aside-seal" aria-hidden="true"><span class="house-sigil"></span><span class="chapter-kicker">Uma história, duas casas</span></div>
-          </aside>
-          <div class="letter-paper">
-            <div class="letter-sealed" id="letter-sealed">
-              <span class="eyebrow">Correspondência privada · Para Juninho</span>
-              <button class="wax-seal" id="open-letter" type="button" aria-label="Romper o selo e abrir a carta">
-                <svg viewBox="0 0 40 40" fill="none" aria-hidden="true"><circle cx="20" cy="20" r="13" stroke="currentColor" stroke-width="1.2"/><path d="M13 13v14M27 13v14M13 20h14M17 13l6 14" stroke="currentColor" stroke-width="1.1" stroke-linecap="round"/></svg>
+      <section id="ritual">
+        <div class="ritual">
+          <div class="ritual-intro">
+            <span class="meta">06 / Ritual</span>
+            <h2>Uma última nota.</h2>
+            <p>Sem pressa. Leia como quem abre algo que foi guardado com cuidado.</p>
+          </div>
+          <div class="letter-card">
+            <div class="letter-closed-state" id="letter-closed">
+              <p class="letter-meta">Para Juninho · De Nicko</p>
+              <button class="letter-seal-button" id="open-letter" type="button" aria-label="Abrir a dedicatória">
+                <svg viewBox="0 0 40 40" fill="none" aria-hidden="true"><circle cx="20" cy="20" r="13" stroke="currentColor" stroke-width="1.2"/><path d="M13 20c5-8 10-8 14 0-4 8-9 8-14 0Z" stroke="currentColor" stroke-width="1.2"/><path d="m20 12 0 16" stroke="currentColor" stroke-width="1"/></svg>
               </button>
-              <p>Clique no selo para abrir a carta.</p>
+              <p>Uma mensagem para guardar.</p>
             </div>
-            <div class="letter-opened" id="letter-opened" hidden>
-              <div class="letter-body" id="letter-body">
-                <p class="letter-greeting">Querido Juninho,</p>
+            <div class="letter-open-state" id="letter-open" hidden>
+              <div class="letter-body">
+                <p class="greeting">Querido Juninho,</p>
                 <p>Hoje, quando penso no que a nossa amizade significa, percebo que ela não depende de sermos iguais ou de concordarmos em tudo. Gosto de saber que a gente consegue conversar, reconhecer as diferenças e continuar escolhendo cuidar desse laço.</p>
                 <p>Sou grato por você ter entrado na minha história e por tudo o que ainda podemos viver. Espero que venham mais encontros, planos, conversas sem pressa e lembranças que a gente vai contar rindo depois.</p>
-                <p>Mesmo sendo Lufa-Lufa e Sonserina, nunca foi uma competição de casas. É só uma forma bonita de lembrar que duas pessoas diferentes podem construir algo muito especial.</p>
+                <p>Mesmo com nossos jeitos diferentes, construímos algo que merece cuidado. É bonito perceber que duas pessoas podem olhar para o mundo de formas próprias e, ainda assim, encontrar um ponto em comum.</p>
                 <p>Que a nossa parceria continue crescendo, sem perder a sinceridade que nos trouxe até aqui. Ainda temos muitos capítulos pela frente.</p>
-                <p class="letter-signoff">Com carinho,<br><span class="signature">Nicko.</span></p>
+                <p class="signoff">Com carinho,<br><span class="signature">Nicko.</span></p>
               </div>
-              <div class="letter-controls">
-                <button class="btn btn-quiet" id="close-letter" type="button">Fechar envelope</button>
-              </div>
+              <button class="letter-close" id="close-letter" type="button">Fechar a mensagem</button>
             </div>
           </div>
         </div>
@@ -1058,219 +758,254 @@
     </main>
 
     <footer class="footer">
-      <p class="footer-mark">Malfeito feito.</p>
-      <p class="footer-meta">Lufa-Lufa &amp; Sonserina · Arquivo de amizade</p>
-    </footer>
-  </div><div class="spell-curtain" id="spell-curtain" role="dialog" aria-modal="true" aria-labelledby="spell-title" aria-hidden="true" tabindex="-1">
-    <div class="spell-content">
-      <svg class="spell-map" viewBox="0 0 600 260" aria-hidden="true">
-        <path d="M54 205C90 160 65 120 110 90s60-4 75-40 55-26 75 5 5 52 45 60 55-22 82-7 18 51 52 55 60-13 101-48"/>
-        <path d="M80 45c30 20 27 55 66 56s56-20 79-3 3 46 35 50 56-28 82-14 20 45 51 42 41-30 72-22"/>
-        <path d="M130 226l32-38 27 10 36-37 38 20 26-33 36 15 35-37 42 7 38-37"/>
-        <path d="M235 31l-12 23 15 18-20 15 11 21M399 83l21 16-10 20 23 17-12 25"/>
-        <path d="M42 130h50m405 45h57M286 10v28m-4 195v24"/>
-        <path d="M294 105l10 10-10 10-10-10zM128 58l6 6-6 6-6-6zM481 213l7 7-7 7-7-7z"/>
+      <svg class="footer-symbol" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+        <circle cx="32" cy="32" r="27" stroke="#8E9692" stroke-width="1"/>
+        <path d="M14 38c8-21 25-22 36-8-8 17-23 23-36 8Z" stroke="#D7B36D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M17 38c11 1 20-7 27-21M22 29l5 2m-1 6 5 2m1-14 5 2" stroke="#E8DFCD" stroke-width="1.2" stroke-linecap="round"/>
       </svg>
-      <p class="spell-title" id="spell-title">O mapa está aberto.</p>
-      <p class="spell-subtitle">Os caminhos desta amizade agora estão à mostra.</p>
-      <button class="btn btn-quiet" id="close-map" type="button">Malfeito feito.</button>
-    </div>
+      <p class="footer-brand">Prata &amp; Mel</p>
+      <p class="footer-sub">Notas sobre uma aliança improvável</p>
+      <div class="footer-bottom"><span>Nicko &amp; Juninho</span><span>Uma amizade em construção</span><span>2026</span></div>
+    </footer>
   </div>
-    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <div class="story-overlay" id="story-overlay" aria-hidden="true">
+    <button class="story-scrim" id="story-scrim" type="button" aria-label="Fechar relato"></button>
+    <aside class="story-drawer" id="story-drawer" role="dialog" aria-modal="true" aria-labelledby="drawer-title">
+      <button class="drawer-close" id="drawer-close" type="button">Fechar ×</button>
+      <p class="meta" id="drawer-kicker">Arquivo / Registro</p>
+      <h2 id="drawer-title">O começo</h2>
+      <p class="drawer-lead" id="drawer-lead"></p>
+      <div class="drawer-columns">
+        <div class="drawer-column"><h3>O olhar de Nicko</h3><p id="drawer-nicko"></p></div>
+        <div class="drawer-column"><h3>O retrato de Juninho</h3><p id="drawer-juninho"></p></div>
+      </div>
+    </aside>
+  </div>
 
   <script>
-  (function () {
-    "use strict";
+    (function () {
+      "use strict";
 
-    // Liberação automática: 30/12/2026 às 17h no fuso de Alagoas (UTC−03:00).
-    const accessGate = document.getElementById("access-gate");
-    const releaseAt = new Date("2026-12-30T17:00:00-03:00").getTime();
-    const countdownFields = {
-      days: document.getElementById("gate-days"),
-      hours: document.getElementById("gate-hours"),
-      minutes: document.getElementById("gate-minutes"),
-      seconds: document.getElementById("gate-seconds")
-    };
-    let countdownInterval = null;
-
-    function unlockGift() {
-      if (!document.body.classList.contains("is-access-locked")) return;
-      if (countdownInterval !== null) window.clearInterval(countdownInterval);
-      Object.keys(countdownFields).forEach(function (key) {
-        countdownFields[key].textContent = "00";
-      });
-      document.body.classList.remove("is-access-locked");
-      accessGate.classList.add("is-unlocked");
-      window.setTimeout(function () {
-        accessGate.hidden = true;
-      }, 850);
-    }
-
-    function updateCountdown() {
-      const remaining = releaseAt - Date.now();
-      if (remaining <= 0) {
-        unlockGift();
-        return;
-      }
-      const totalSeconds = Math.floor(remaining / 1000);
-      const values = {
-        days: Math.floor(totalSeconds / 86400),
-        hours: Math.floor((totalSeconds % 86400) / 3600),
-        minutes: Math.floor((totalSeconds % 3600) / 60),
-        seconds: totalSeconds % 60
+      // Liberação programada mantida: 30/12/2026 às 17h no horário de Alagoas.
+      const gate = document.getElementById("access-gate");
+      const releaseAt = new Date("2026-12-30T17:00:00-03:00").getTime();
+      const fields = {
+        days: document.getElementById("gate-days"),
+        hours: document.getElementById("gate-hours"),
+        minutes: document.getElementById("gate-minutes"),
+        seconds: document.getElementById("gate-seconds")
       };
-      Object.keys(values).forEach(function (key) {
-        countdownFields[key].textContent = String(values[key]).padStart(2, "0");
-      });
-    }
+      let countdownTimer = null;
 
-    updateCountdown();
-    if (document.body.classList.contains("is-access-locked")) {
-      countdownInterval = window.setInterval(updateCountdown, 1000);
-    }
-
-    const THEME_KEY = "junin_archive_theme_v2";
-    const themeButtons = document.querySelectorAll("[data-theme-choice]");
-    const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-
-    function setTheme(theme) {
-      const active = theme === "lufa-lufa" ? "lufa-lufa" : "sonserina";
-      document.documentElement.setAttribute("data-theme", active);
-      themeButtons.forEach(function (button) {
-        button.setAttribute("aria-pressed", String(button.dataset.themeChoice === active));
-      });
-      document.querySelector('meta[name="theme-color"]').setAttribute("content", active === "sonserina" ? "#0b100e" : "#f4ecd8");
-      try { localStorage.setItem(THEME_KEY, active); } catch (error) {}
-    }
-    themeButtons.forEach(function (button) {
-      button.addEventListener("click", function () { setTheme(button.dataset.themeChoice); });
-    });
-    setTheme((function () {
-      try { return localStorage.getItem(THEME_KEY) || "sonserina"; }
-      catch (error) { return "sonserina"; }
-    })());
-
-    document.querySelectorAll(".truth-card").forEach(function (card) {
-      card.addEventListener("click", function () {
-        const revealed = card.classList.toggle("is-revealed");
-        card.setAttribute("aria-expanded", String(revealed));
-      });
-    });
-
-    // The letter is a finished dedication, with no editing tools in the public page.
-    const sealButton = document.getElementById("open-letter");
-    const closeLetterButton = document.getElementById("close-letter");
-    const sealedLetter = document.getElementById("letter-sealed");
-    const openedLetter = document.getElementById("letter-opened");
-    sealButton.addEventListener("click", function () {
-      sealButton.classList.add("is-breaking");
-      window.setTimeout(function () {
-        sealedLetter.hidden = true;
-        openedLetter.hidden = false;
-        openedLetter.classList.add("ink-reveal");
-        openedLetter.setAttribute("tabindex", "-1");
-        openedLetter.focus();
-      }, reducedMotion ? 30 : 360);
-    });
-    closeLetterButton.addEventListener("click", function () {
-      openedLetter.hidden = true;
-      sealedLetter.hidden = false;
-      sealButton.classList.remove("is-breaking");
-      sealButton.focus();
-    });
-
-    // "Juro solenemente..." opens the map; "Malfeito feito." closes it.
-    const mapButton = document.getElementById("open-map");
-    const closeMapButton = document.getElementById("close-map");
-    const mapCurtain = document.getElementById("spell-curtain");
-    function closeMap() {
-      if (!mapCurtain.classList.contains("is-open")) return;
-      mapCurtain.classList.remove("is-open");
-      mapCurtain.setAttribute("aria-hidden", "true");
-      mapButton.focus();
-      document.getElementById("dupla").scrollIntoView({ behavior: reducedMotion ? "auto" : "smooth", block: "start" });
-    }
-    mapButton.addEventListener("click", function () {
-      mapCurtain.classList.add("is-open");
-      mapCurtain.setAttribute("aria-hidden", "false");
-      closeMapButton.focus();
-    });
-    closeMapButton.addEventListener("click", closeMap);
-    document.addEventListener("keydown", function (event) {
-      if (!mapCurtain.classList.contains("is-open")) return;
-      if (event.key === "Escape") {
-        closeMap();
-        return;
+      function unlockGift() {
+        if (!document.body.classList.contains("is-access-locked")) return;
+        if (countdownTimer !== null) window.clearInterval(countdownTimer);
+        document.body.classList.remove("is-access-locked");
+        gate.classList.add("is-unlocked");
+        window.setTimeout(function () { gate.hidden = true; }, 800);
       }
-      // O botão de encerramento é o único controle do mapa; mantenha o foco dentro do diálogo.
-      if (event.key === "Tab") {
-        event.preventDefault();
-        closeMapButton.focus();
-      }
-    });
-
-    // Gold dust pauses when the opening scene leaves the viewport.
-    const canvas = document.getElementById("stardust");
-    const context = canvas && canvas.getContext ? canvas.getContext("2d") : null;
-    if (context && !reducedMotion) {
-      let particles = [], width = 0, height = 0, frameId = 0;
-      let frameNumber = 0, lastFrame = 0, inView = false;
-      function resizeCanvas() {
-        const rect = canvas.getBoundingClientRect();
-        const ratio = Math.min(window.devicePixelRatio || 1, 1);
-        width = rect.width;
-        height = rect.height;
-        canvas.width = Math.max(1, Math.round(width * ratio));
-        canvas.height = Math.max(1, Math.round(height * ratio));
-        context.setTransform(ratio, 0, 0, ratio, 0, 0);
-        particles = Array.from({ length: width < 700 ? 12 : 24 }, function () {
-          return {
-            x: Math.random() * width, y: Math.random() * height,
-            radius: .45 + Math.random() * .9, alpha: .14 + Math.random() * .28,
-            speed: .07 + Math.random() * .13, drift: (Math.random() - .5) * .08
-          };
+      function updateCountdown() {
+        const remaining = releaseAt - Date.now();
+        if (remaining <= 0) {
+          unlockGift();
+          return;
+        }
+        const total = Math.floor(remaining / 1000);
+        const values = {
+          days: Math.floor(total / 86400),
+          hours: Math.floor((total % 86400) / 3600),
+          minutes: Math.floor((total % 3600) / 60),
+          seconds: total % 60
+        };
+        Object.keys(values).forEach(function (key) {
+          fields[key].textContent = String(values[key]).padStart(2, "0");
         });
       }
-      function draw(timestamp) {
-        frameId = 0;
-        if (!inView || document.hidden) return;
-        if (timestamp - lastFrame < 40) { frameId = requestAnimationFrame(draw); return; }
-        lastFrame = timestamp;
-        context.clearRect(0, 0, width, height);
-        particles.forEach(function (particle) {
-          particle.y -= particle.speed;
-          particle.x += particle.drift;
-          if (particle.y < -3) { particle.y = height + 3; particle.x = Math.random() * width; }
-          if (particle.x < -3) particle.x = width + 3;
-          if (particle.x > width + 3) particle.x = -3;
-          const alpha = particle.alpha * (.78 + Math.sin(frameNumber * .025 + particle.x) * .22);
-          context.beginPath();
-          context.arc(particle.x, particle.y, particle.radius, 0, Math.PI * 2);
-          context.fillStyle = "rgba(221,190,120," + alpha + ")";
-          context.fill();
+      updateCountdown();
+      if (document.body.classList.contains("is-access-locked")) {
+        countdownTimer = window.setInterval(updateCountdown, 1000);
+      }
+
+      // Theme switch: the editorial colors remain restrained in both atmospheres.
+      const modeButtons = document.querySelectorAll("[data-mode]");
+      const themeKey = "prata_mel_theme";
+      function setMode(mode) {
+        const active = mode === "lago-negro" ? "lago-negro" : "estufa";
+        document.documentElement.setAttribute("data-theme", active);
+        modeButtons.forEach(function (button) {
+          button.setAttribute("aria-pressed", String(button.dataset.mode === active));
         });
-        frameNumber++;
-        frameId = requestAnimationFrame(draw);
+        document.querySelector('meta[name="theme-color"]').setAttribute(
+          "content", active === "lago-negro" ? "#162621" : "#F5F2EB"
+        );
+        try { localStorage.setItem(themeKey, active); } catch (error) {}
       }
-      function start() { if (inView && !document.hidden && !frameId) frameId = requestAnimationFrame(draw); }
-      function stop() { if (frameId) cancelAnimationFrame(frameId); frameId = 0; }
-      resizeCanvas();
-      if ("IntersectionObserver" in window) {
-        const observer = new IntersectionObserver(function (records) {
-          inView = records[0].isIntersecting;
-          if (inView) start(); else stop();
-        }, { threshold: .02 });
-        observer.observe(canvas);
-      } else {
-        inView = true;
-        start();
-      }
-      document.addEventListener("visibilitychange", function () {
-        if (document.hidden) stop(); else start();
+      modeButtons.forEach(function (button) {
+        button.addEventListener("click", function () { setMode(button.dataset.mode); });
       });
-      window.addEventListener("resize", resizeCanvas, { passive: true });
-    }
-  })();
-</script>
+      setMode((function () {
+        try { return localStorage.getItem(themeKey) || "estufa"; }
+        catch (error) { return "estufa"; }
+      })());
+
+      // Narrative drawers contain only known memories and observations, not invented quotes.
+      const stories = {
+        encontro: {
+          kicker: "01 / O começo",
+          title: "O encontro na porta",
+          lead: "Tudo começou de um jeito cotidiano: amigos em comum, conversas soltas e encontros na porta.",
+          nicko: "O que parecia apenas mais um encontro entre pessoas conhecidas acabou virando o primeiro capítulo de uma amizade que hoje é guardada com carinho.",
+          juninho: "Na lembrança de Nicko, a conexão nasceu sem anúncio ou grande plano. A convivência foi dando forma ao vínculo."
+        },
+        convivencia: {
+          kicker: "02 / A convivência",
+          title: "A calma que engana",
+          lead: "A primeira impressão não conta tudo. A convivência revela camadas que só aparecem com o tempo.",
+          nicko: "A calma de Juninho foi uma das primeiras impressões, mas o convívio mostrou também seu lado divertido e espontâneo.",
+          juninho: "O retrato que Nicko guarda combina tranquilidade, humor e a capacidade de levar a sério o que realmente importa."
+        },
+        diferencas: {
+          kicker: "03 / Os ajustes",
+          title: "Diferenças e reencontros",
+          lead: "Nem toda fase foi simples. A amizade também precisou aprender a atravessar os desencontros.",
+          nicko: "Vocês já tiveram desavenças por serem diferentes e por nem sempre se sentirem compreendidos. O que fez diferença foi conversar e procurar resolver.",
+          juninho: "A história que Nicko conta não apaga as diferenças: mostra que elas existem e que a parceria encontrou maneiras de seguir."
+        },
+        agora: {
+          kicker: "04 / O presente",
+          title: "O que fica",
+          lead: "Há detalhes que viram lembrança: um abraço, uma voz tranquila e uma risada que melhora o dia.",
+          nicko: "São gestos que Nicko associa à presença de Juninho e que fazem a amizade ter um lugar especial na sua memória.",
+          juninho: "No retrato de Nicko, Juninho é alguém que consegue ser leve sem deixar de reconhecer quando um momento pede maturidade."
+        }
+      };
+      const overlay = document.getElementById("story-overlay");
+      const drawer = document.getElementById("story-drawer");
+      const drawerClose = document.getElementById("drawer-close");
+      const storyScrim = document.getElementById("story-scrim");
+      const drawerFields = {
+        kicker: document.getElementById("drawer-kicker"),
+        title: document.getElementById("drawer-title"),
+        lead: document.getElementById("drawer-lead"),
+        nicko: document.getElementById("drawer-nicko"),
+        juninho: document.getElementById("drawer-juninho")
+      };
+      let drawerReturnFocus = null;
+
+      function openStory(key, trigger) {
+        const story = stories[key];
+        if (!story) return;
+        drawerReturnFocus = trigger;
+        drawerFields.kicker.textContent = story.kicker;
+        drawerFields.title.textContent = story.title;
+        drawerFields.lead.textContent = story.lead;
+        drawerFields.nicko.textContent = story.nicko;
+        drawerFields.juninho.textContent = story.juninho;
+        overlay.classList.add("is-open");
+        overlay.setAttribute("aria-hidden", "false");
+        document.body.style.overflow = "hidden";
+        drawerClose.focus();
+      }
+      function closeStory() {
+        if (!overlay.classList.contains("is-open")) return;
+        overlay.classList.remove("is-open");
+        overlay.setAttribute("aria-hidden", "true");
+        document.body.style.overflow = "";
+        if (drawerReturnFocus) drawerReturnFocus.focus();
+      }
+      document.querySelectorAll("[data-story]").forEach(function (button) {
+        button.addEventListener("click", function () { openStory(button.dataset.story, button); });
+      });
+      drawerClose.addEventListener("click", closeStory);
+      storyScrim.addEventListener("click", closeStory);
+
+      // Scenario selector uses the friendship traits already described by Nicko.
+      const scenarios = {
+        diferenca: {
+          nickoTitle: "Ouvir e conversar",
+          nicko: "Para você, a diferença não precisa ser o fim da conversa. O importante é tentar compreender e encontrar uma maneira de resolver.",
+          juninhoTitle: "Seriedade na medida",
+          juninho: "Do jeito que você o descreve, ele sabe equilibrar tranquilidade, diversão e responsabilidade quando o momento pede."
+        },
+        leveza: {
+          nickoTitle: "Guardar o instante",
+          nicko: "Você valoriza a presença real e os detalhes que transformam um encontro comum em uma memória boa.",
+          juninhoTitle: "Mudar o clima",
+          juninho: "A risada bonita e o lado divertido dele são detalhes que, segundo você, deixam a convivência mais leve."
+        },
+        presenca: {
+          nickoTitle: "Ficar por perto",
+          nicko: "Lealdade, paciência e coração aberto aparecem na sua maneira de cuidar das amizades.",
+          juninhoTitle: "Um jeito de acolher",
+          juninho: "O abraço e a voz suave são duas das lembranças que você associa à presença dele."
+        }
+      };
+      const scenarioButtons = document.querySelectorAll("[data-scenario]");
+      const result = document.getElementById("scenario-result");
+      function chooseScenario(key) {
+        const item = scenarios[key];
+        if (!item) return;
+        scenarioButtons.forEach(function (button) {
+          button.setAttribute("aria-pressed", String(button.dataset.scenario === key));
+        });
+        result.innerHTML = "";
+        const sides = [
+          { label: "Nicko / Mel", title: item.nickoTitle, text: item.nicko },
+          { label: "Juninho / Prata", title: item.juninhoTitle, text: item.juninho }
+        ];
+        sides.forEach(function (side) {
+          const article = document.createElement("article");
+          article.className = "scenario-side";
+          const label = document.createElement("span");
+          label.className = "meta";
+          label.textContent = side.label;
+          const title = document.createElement("h3");
+          title.textContent = side.title;
+          const paragraph = document.createElement("p");
+          paragraph.textContent = side.text;
+          article.append(label,title,paragraph);
+          result.appendChild(article);
+        });
+        result.classList.remove("scenario-result");
+        void result.offsetWidth;
+        result.classList.add("scenario-result");
+      }
+      scenarioButtons.forEach(function (button) {
+        button.addEventListener("click", function () { chooseScenario(button.dataset.scenario); });
+      });
+
+      // Open/close the final note.
+      const seal = document.getElementById("open-letter");
+      const closedLetter = document.getElementById("letter-closed");
+      const openedLetter = document.getElementById("letter-open");
+      const closeLetter = document.getElementById("close-letter");
+      seal.addEventListener("click", function () {
+        seal.classList.add("is-open");
+        window.setTimeout(function () {
+          closedLetter.hidden = true;
+          openedLetter.hidden = false;
+          openedLetter.classList.add("ink-reveal");
+          closeLetter.focus();
+        }, window.matchMedia("(prefers-reduced-motion: reduce)").matches ? 10 : 350);
+      });
+      closeLetter.addEventListener("click", function () {
+        openedLetter.hidden = true;
+        closedLetter.hidden = false;
+        seal.classList.remove("is-open");
+        seal.focus();
+      });
+
+      document.addEventListener("keydown", function (event) {
+        if (event.key === "Escape") {
+          closeStory();
+        }
+        if (overlay.classList.contains("is-open") && event.key === "Tab") {
+          event.preventDefault();
+          drawerClose.focus();
+        }
+      });
+    })();
+  </script>
 </body>
 </html>
