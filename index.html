@@ -6,6 +6,7 @@
   <meta name="theme-color" content="#0b100e">
   <meta name="description" content="Um arquivo mágico de amizade entre Lufa-Lufa e Sonserina. Uma história feita de encontros, conversas e memórias com Juninho.">
   <title>Lufa-Lufa &amp; Sonserina — Um arquivo de amizade</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Cpath d=%27M32 4 56 13v18c0 14-10 23-24 29C18 54 8 45 8 31V13z%27 fill=%27%23151d18%27 stroke=%27%23d6bd83%27 stroke-width=%273%27/%3E%3Cpath d=%27M32 9 13 16v15c0 11 7 18 19 24z%27 fill=%27%23d1a33d%27/%3E%3Cpath d=%27M32 9 51 16v15c0 11-7 18-19 24z%27 fill=%27%23266b50%27/%3E%3Cpath d=%27M32 15v34%27 stroke=%27%23d9ded8%27 stroke-width=%272%27/%3E%3Cpath d=%27m32 22 3 5-3 5-3-5z%27 fill=%27%23e7e0cf%27/%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&family=Pinyon+Script&display=swap" rel="stylesheet">
@@ -41,6 +42,9 @@
       --header: rgba(11,16,14,.84);
       --seal: #7f1d27;
       --seal-light: #a6343d;
+      --lufa-gold: #e1bd68;
+      --sonserina-emerald: #66b28d;
+      --serpent-silver: #c8d2ce;
     }
     [data-theme="lufa-lufa"] {
       color-scheme: light;
@@ -64,6 +68,9 @@
       --header: rgba(244,236,216,.9);
       --seal: #811e25;
       --seal-light: #a8323d;
+      --lufa-gold: #81520a;
+      --sonserina-emerald: #1d654b;
+      --serpent-silver: #58685f;
     }
     * { box-sizing: border-box; }
     html { scroll-behavior: smooth; scroll-padding-top: 88px; }
@@ -419,6 +426,130 @@
     @keyframes seal-break { 0% { transform: rotate(0) scale(1); } 35% { transform: rotate(10deg) scale(1.12); } 100% { transform: rotate(-18deg) scale(.65); opacity: 0; } }
     @keyframes curtain-in { from { opacity: 0; } to { opacity: 1; } }
     @keyframes draw-map { to { stroke-dashoffset: 0; } }
+
+    /* Direção de arte das duas casas: ouro da Lufa-Lufa e esmeralda/prata da Sonserina. */
+    [data-theme="sonserina"] body {
+      background:
+        radial-gradient(ellipse at 50% -14%, rgba(75,128,143,.19), transparent 52%),
+        radial-gradient(ellipse at 12% 44%, rgba(30,72,57,.28), transparent 54%),
+        linear-gradient(180deg, #0b100e 0%, #0d1713 55%, #09100e 100%);
+    }
+    [data-theme="lufa-lufa"] body {
+      background-color: var(--page);
+      background-image:
+        radial-gradient(ellipse at 12% 10%, rgba(255,255,255,.52), transparent 48%),
+        radial-gradient(circle at 1px 1px, rgba(117,82,34,.075) .7px, transparent .9px),
+        repeating-linear-gradient(0deg, transparent 0 7px, rgba(110,78,34,.028) 7px 8px);
+      background-size: auto, 17px 17px, auto;
+    }
+    html { scroll-padding-top: 100px; }
+    section { scroll-margin-top: 100px; }
+    .display-title em { font-style: normal; }
+    .house-text--lufa { color: var(--lufa-gold); }
+    .house-text--sonserina { color: var(--sonserina-emerald); }
+    .main-nav a { display: inline-flex; min-height: 44px; align-items: center; }
+    .theme-switch button { min-height: 44px; }
+    .profile-top { min-height: 78px; }
+    .house-heading { display: flex; align-items: center; gap: 18px; }
+    .house-sigil {
+      display: inline-block;
+      width: 42px; height: 49px; flex: 0 0 auto;
+      clip-path: polygon(50% 0, 94% 15%, 86% 70%, 50% 100%, 14% 70%, 6% 15%);
+      background: linear-gradient(90deg, var(--lufa-gold) 0 50%, var(--sonserina-emerald) 50% 100%);
+      filter: drop-shadow(0 4px 5px var(--shadow));
+      position: relative;
+    }
+    .house-sigil::after {
+      content: ""; position: absolute; inset: 5px;
+      clip-path: polygon(50% 0, 94% 15%, 86% 70%, 50% 100%, 14% 70%, 6% 15%);
+      border: 1px solid var(--serpent-silver);
+      background: linear-gradient(90deg, rgba(20,18,13,.16) 0 50%, rgba(10,20,16,.16) 50% 100%);
+    }
+    .house-label--lufa { color: var(--lufa-gold); }
+    .house-label--sonserina { color: var(--sonserina-emerald); }
+    .profile--lufa .tag { border-color: color-mix(in srgb, var(--lufa-gold) 42%, transparent); }
+    .profile--sonserina .tag { border-color: color-mix(in srgb, var(--sonserina-emerald) 42%, transparent); }
+    .hero-portrait--lufa .portrait-button { border-color: var(--lufa-gold); }
+    .hero-portrait--sonserina .portrait-button { border-color: var(--sonserina-emerald); }
+    .hero-portrait--lufa .portrait-label { color: var(--lufa-gold); }
+    .hero-portrait--sonserina .portrait-label { color: var(--sonserina-emerald); }
+    .hero-portrait--sonserina .portrait-button::before,
+    .hero-portrait--sonserina .portrait-button::after { border-color: var(--sonserina-emerald); }
+    .hero-portrait--lufa .portrait-button::before,
+    .hero-portrait--lufa .portrait-button::after { border-color: var(--lufa-gold); }
+    .truth-card {
+      border-color: var(--serpent-silver);
+      box-shadow: inset 0 0 0 5px var(--surface), inset 0 0 0 6px color-mix(in srgb, var(--sonserina-emerald) 40%, transparent);
+    }
+    .truth-card:hover { border-color: var(--sonserina-emerald); }
+    .truth-index { color: var(--sonserina-emerald); }
+    .chapter {
+      display: block; max-width: 850px; padding: 0 0 34px;
+      border-bottom: 1px solid var(--line);
+    }
+    .chapter.reverse { margin-left: auto; }
+    .chapter.reverse > div { text-align: right; }
+    .chapter.reverse p { margin-left: auto; }
+    .chapter-number { color: var(--accent-soft); }
+    .letter-aside-seal {
+      display: flex; align-items: center; gap: 18px;
+      margin-top: 34px; color: var(--muted); font: 9px var(--font-title);
+      letter-spacing: .15em; text-transform: uppercase;
+    }
+    .letter-aside-seal .house-sigil { width: 38px; height: 45px; }
+    .letter-paper > * { position: relative; z-index: 1; }
+    .letter-paper::before, .letter-paper::after { z-index: 0; }
+    .letter-sealed .eyebrow { color: #74552b; }
+    .memory-grid { grid-template-columns: repeat(3, minmax(0,1fr)); gap: clamp(16px,3vw,28px); }
+    .memory-caption { min-height: 44px; }
+    .memory-caption-text {
+      display: block; min-height: 28px; outline: none;
+      white-space: pre-wrap; overflow-wrap: anywhere;
+    }
+    .memory-caption-text:focus {
+      color: var(--ink); background: var(--surface);
+      box-shadow: 0 0 0 1px var(--accent); outline: none;
+    }
+    .memory-kind { pointer-events: none; user-select: none; }
+    .memory-frame:active { transform: scale(.985); }
+    .portrait-button img { background: rgba(0,0,0,.08); }
+    #stardust { z-index: 0; }
+    .hero-grid { position: relative; z-index: 1; }
+    .spell-curtain { z-index: 70; }
+    .spell-curtain[aria-hidden="true"] { visibility: hidden; }
+    .spell-curtain.is-open[aria-hidden="false"] { visibility: visible; }
+    .skip-link { z-index: 100; }
+    @media (max-width: 900px) {
+      .header-inner { gap: 14px; }
+      .main-nav { gap: 10px; }
+      .main-nav a { font-size: 8px; letter-spacing: .07em; }
+    }
+    @media (max-width: 720px) {
+      html { scroll-padding-top: 126px; }
+      section { scroll-margin-top: 126px; }
+      .header-inner { width: min(100% - 28px,var(--page-width)); min-height: 0; }
+      .main-nav { min-height: 44px; }
+      .main-nav a { flex: 0 0 auto; }
+      .hero { min-height: auto; }
+      .chapter.reverse { margin-left: 0; }
+      .chapter.reverse > div { text-align: left; }
+      .chapter.reverse p { margin-left: 0; }
+      .memory-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
+      .profile-top { min-height: 68px; }
+    }
+    @media (max-width: 380px) {
+      .header-inner { column-gap: 8px; }
+      .brand { font-size: 10px; }
+      .theme-switch button { padding: 0 8px; font-size: 8px; }
+      .memory-grid { gap: 14px 10px; }
+      .memory-frame { padding: 6px; }
+      .letter-paper { padding: 32px 20px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      #stardust { display: none; }
+      .page-shell, .portrait-button, .memory-frame, .truth-card { transition: none !important; }
+    }
+
     @media (max-width: 900px) {
       .main-nav { gap: 13px; }
       .main-nav a { font-size: 9px; }
@@ -497,7 +628,7 @@
         <div class="hero-grid">
           <div>
             <span class="eyebrow">Arquivo de Amizade · Edição Especial</span>
-            <h1 class="display-title" id="hero-title">Entre a lealdade da <em>Lufa-Lufa</em> e a calma que engana da <em>Sonserina</em>.</h1>
+            <h1 class="display-title" id="hero-title">Entre a lealdade da <em class="house-text house-text--lufa">Lufa-Lufa</em> e a calma que engana da <em class="house-text house-text--sonserina">Sonserina</em>.</h1>
             <p class="hero-copy">Um registro literário e visual da nossa história — de onde tudo começou na porta, entre amigos em comum, até o laço que construímos mesmo sendo de casas diferentes.</p>
             <div class="hero-actions">
               <button class="btn" id="open-map" type="button">Juro solenemente não fazer nada de bom <span aria-hidden="true">→</span></button>
@@ -506,13 +637,13 @@
             <p class="hero-note"><span>Registro nº 01</span> · Algumas amizades parecem ter sido escritas muito antes do primeiro encontro.</p>
           </div>
           <div class="hero-portraits" aria-label="Retratos dos dois amigos">
-            <div class="hero-portrait">
+            <div class="hero-portrait hero-portrait--lufa">
               <button class="portrait-button" type="button" data-upload-slot="hero-lufa" aria-label="Trocar retrato da Lufa-Lufa">
                 <img data-asset="Gemini_Generated_Image_2dd9fc504346cedc.png" alt="Ilustração da Lufa-Lufa">
                 <span class="portrait-label">Você<small>Lufa-Lufa</small></span>
               </button>
             </div>
-            <div class="hero-portrait">
+            <div class="hero-portrait hero-portrait--sonserina">
               <button class="portrait-button" type="button" data-upload-slot="hero-sonserina" aria-label="Trocar retrato do Juninho">
                 <img data-asset="Gemini_Generated_Image_42f53888e223cc7b.png" alt="Ilustração da Sonserina">
                 <span class="portrait-label">Juninho<small>Sonserina</small></span>
@@ -530,22 +661,16 @@
           <h2>Os Protagonistas</h2>
         </div>
         <div class="profiles">
-          <article class="profile">
+          <article class="profile profile--lufa">
             <div class="profile-top">
-              <button class="profile-image" type="button" data-upload-slot="profile-lufa" aria-label="Trocar retrato do amigo da Lufa-Lufa">
-                <img data-asset="Gemini_Generated_Image_2dd9fc504346cedc.png" alt="Chibi da Lufa-Lufa">
-              </button>
-              <div><span class="chapter-kicker">Casa Lufa-Lufa</span><h3>Você</h3></div>
+              <div class="house-heading"><span class="house-sigil house-sigil--lufa" aria-hidden="true"></span><div><span class="chapter-kicker house-label house-label--lufa">Casa Lufa-Lufa</span><h3>Você</h3></div></div>
             </div>
             <p>Guiado pela lealdade, pela paciência e pelo coração aberto. Quem valoriza a presença real, cuida dos detalhes e transforma encontros simples em memórias que ficam para sempre.</p>
             <div class="tags"><span class="tag">Lealdade</span><span class="tag">Paciência</span><span class="tag">Coração Aberto</span></div>
           </article>
-          <article class="profile">
+          <article class="profile profile--sonserina">
             <div class="profile-top">
-              <button class="profile-image" type="button" data-upload-slot="profile-juninho" aria-label="Trocar retrato do Juninho">
-                <img data-asset="Gemini_Generated_Image_42f53888e223cc7b.png" alt="Chibi do Juninho da Sonserina">
-              </button>
-              <div><span class="chapter-kicker">Casa Sonserina</span><h3>Juninho</h3></div>
+              <div class="house-heading"><span class="house-sigil house-sigil--sonserina" aria-hidden="true"></span><div><span class="chapter-kicker house-label house-label--sonserina">Casa Sonserina</span><h3>Juninho</h3></div></div>
             </div>
             <p>Sempre passou a impressão de ser mais calmo, mas só engana. É muito divertido, sabe levar as coisas a sério na medida certa e carrega o melhor abraço de todos, uma voz suave e uma risada bonita.</p>
             <div class="tags"><span class="tag">Calma que Engana</span><span class="tag">Melhor Abraço</span><span class="tag">Voz Suave &amp; Risada Bonita</span></div>
@@ -567,22 +692,18 @@
         <div class="chapters">
           <article class="chapter">
             <div><span class="chapter-number">01</span><h3>O Encontro na Porta</h3><p>Tudo começou de forma despretensiosa, por conta dos amigos que temos em comum e que sempre se reuniam na porta. Entre conversas soltas e encontros do cotidiano, nasceu a conexão que nos trouxe até aqui.</p></div>
-            <div class="chapter-art"><button class="art-frame portrait-button" type="button" data-upload-slot="chapter-01" aria-label="Trocar imagem do capítulo 1"><img data-asset="20260710_215352.jpg" alt="Primeira lembrança do arquivo"></button></div>
           </article>
           <div class="ornament-divider" aria-hidden="true"><svg viewBox="0 0 58 18"><path d="M2 9h16l5-5 6 5-6 5-5-5m38 0H40l-5-5-6 5 6 5 5-5M29 2l2 7-2 7-2-7z" fill="none" stroke="currentColor" stroke-width=".8"/></svg></div>
           <article class="chapter reverse">
             <div><span class="chapter-number">02</span><h3>A Calma que Engana</h3><p>Quem vê o Juninho de fora acha que ele é sempre o mais tranquilo do grupo, mas isso só engana. Na convivência, revela um lado super divertido — sem perder a maturidade de levar as coisas a sério quando realmente importa.</p></div>
-            <div class="chapter-art"><button class="art-frame portrait-button" type="button" data-upload-slot="chapter-02" aria-label="Trocar imagem do capítulo 2"><img data-asset="Gemini_Generated_Image_4bd79be2131c4c22.png" alt="Ilustração do segundo capítulo"></button></div>
           </article>
           <div class="ornament-divider" aria-hidden="true"><svg viewBox="0 0 58 18"><path d="M2 9h16l5-5 6 5-6 5-5-5m38 0H40l-5-5-6 5 6 5 5-5M29 2l2 7-2 7-2-7z" fill="none" stroke="currentColor" stroke-width=".8"/></svg></div>
           <article class="chapter">
             <div><span class="chapter-number">03</span><h3>Diferenças e Reencontros</h3><p>Nem tudo foi linha reta. Já tivemos muitas desavenças por sermos diferentes e por momentos de não nos sentirmos tão compreendidos. Ainda assim, a marca da nossa amizade sempre foi a mesma: conversar e resolver.</p></div>
-            <div class="chapter-art"><button class="art-frame portrait-button" type="button" data-upload-slot="chapter-03" aria-label="Trocar imagem do capítulo 3"><img data-asset="20260710_215358.jpg" alt="Lembrança do terceiro capítulo"></button></div>
           </article>
           <div class="ornament-divider" aria-hidden="true"><svg viewBox="0 0 58 18"><path d="M2 9h16l5-5 6 5-6 5-5-5m38 0H40l-5-5-6 5 6 5 5-5M29 2l2 7-2 7-2-7z" fill="none" stroke="currentColor" stroke-width=".8"/></svg></div>
           <article class="chapter reverse">
             <div><span class="chapter-number">04</span><h3>O Porto Seguro</h3><p>No fim das contas, o que fica são os gestos que acolhem: o melhor abraço de todos, a voz suave que traz calma e a risada bonita que muda o clima de qualquer dia.</p></div>
-            <div class="chapter-art"><button class="art-frame portrait-button" type="button" data-upload-slot="chapter-04" aria-label="Trocar imagem do capítulo 4"><img data-asset="Gemini_Generated_Image_5600571ef3f3fa24.png" alt="Ilustração do quarto capítulo"></button></div>
           </article>
         </div>
       </section>
@@ -623,11 +744,6 @@
           <h2>Mural de Memórias</h2>
           <p>Clique no quadro para subir uma foto e toque na legenda para editar.</p>
         </div>
-        <div class="memory-tools" role="group" aria-label="Filtrar retratos">
-          <button class="filter-btn" type="button" data-filter="todos" aria-pressed="true">Todas</button>
-          <button class="filter-btn" type="button" data-filter="fotografia" aria-pressed="false">Fotografias</button>
-          <button class="filter-btn" type="button" data-filter="ilustracao" aria-pressed="false">Ilustrações</button>
-        </div>
         <div class="memory-grid" id="memory-grid" aria-live="polite"></div>
       </section>
 
@@ -641,7 +757,7 @@
               <h2>A Carta Final</h2>
             </div>
             <p>Uma mensagem escrita para ficar guardada. Clique no selo para abrir o envelope ou personalize o texto quando quiser.</p>
-            <div class="art-frame"><img data-asset="Gemini_Generated_Image_b9591c2eefae1b67.png" alt="Ilustração de encerramento do arquivo"></div>
+            <div class="letter-aside-seal" aria-hidden="true"><span class="house-sigil"></span><span class="chapter-kicker">Uma história, duas casas</span></div>
           </aside>
           <div class="letter-paper">
             <div class="letter-sealed" id="letter-sealed">
@@ -694,385 +810,530 @@
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
   <script>
-    (function () {
-      "use strict";
+  (function () {
+    "use strict";
 
-      const STORAGE = {
-        theme: "junin_archive_theme_v2",
-        letter: "junin_archive_letter_v2",
-        captions: "junin_archive_captions_v2",
-        images: "junin_archive_images_v2"
-      };
+    const STORAGE = {
+      theme: "junin_archive_theme_v2",
+      letter: "junin_archive_letter_v2",
+      captions: "junin_archive_captions_v2",
+      legacyImages: "junin_archive_images_v2"
+    };
+    const MEDIA_DB = "junin-archive-media";
+    const MEDIA_STORE = "uploads";
+    const assets = [
+      { name: "20260710_215352.jpg", caption: "Onde tudo começou, reunidos na porta." },
+      { name: "20260710_215358.jpg", caption: "A calma que só engana e a risada bonita." },
+      { name: "20260710_215401.jpg", caption: "Lufa-Lufa & Sonserina: nossa dupla." }
+    ];
+    const assetUrl = function (name) {
+      return "chibis%20e%20eu%20e%20ele/" + encodeURIComponent(name);
+    };
 
-      const assets = [
-        { name: "20260710_215352.jpg", type: "fotografia", caption: "Onde tudo começou, reunidos na porta." },
-        { name: "20260710_215358.jpg", type: "fotografia", caption: "A calma que só engana e a risada bonita." },
-        { name: "20260710_215401.jpg", type: "fotografia", caption: "Lufa-Lufa &amp; Sonserina: nossa dupla." },
-        { name: "Gemini_Generated_Image_2dd9fc504346cedc.png", type: "ilustracao", caption: "O melhor abraço de todos." },
-        { name: "Gemini_Generated_Image_2dd9fc504346cedc (1).png", type: "ilustracao", caption: "Um retrato para guardar." },
-        { name: "Gemini_Generated_Image_2dd9fc504346cedc (2).png", type: "ilustracao", caption: "A nossa dupla, em versão ilustrada." },
-        { name: "Gemini_Generated_Image_42f53888e223cc7b.png", type: "ilustracao", caption: "Sonserina: calma que engana." },
-        { name: "Gemini_Generated_Image_42f53888e223cc7b (1).png", type: "ilustracao", caption: "Juninho, personagem principal." },
-        { name: "Gemini_Generated_Image_42f53888e223cc7b (2).png", type: "ilustracao", caption: "Um detalhe desta coleção." },
-        { name: "Gemini_Generated_Image_4bd79be2131c4c22.png", type: "ilustracao", caption: "A amizade também mora nas pequenas coisas." },
-        { name: "Gemini_Generated_Image_4bd79be2131c4c22 (1).png", type: "ilustracao", caption: "Um momento que merece moldura." },
-        { name: "Gemini_Generated_Image_4bd79be2131c4c22 (2).png", type: "ilustracao", caption: "Duas casas, uma história." },
-        { name: "Gemini_Generated_Image_4bd79be2131c4c22 (3).png", type: "ilustracao", caption: "Mais uma página do nosso arquivo." },
-        { name: "Gemini_Generated_Image_5600571ef3f3fa24.png", type: "ilustracao", caption: "Um porto seguro em forma de amizade." },
-        { name: "Gemini_Generated_Image_64019d5f9ae90197.png", type: "ilustracao", caption: "A coleção de lembranças continua." },
-        { name: "Gemini_Generated_Image_64019d5f9ae90197 (1).png", type: "ilustracao", caption: "Um retrato da nossa parceria." },
-        { name: "Gemini_Generated_Image_64019d5f9ae90197 (2).png", type: "ilustracao", caption: "A lealdade que atravessa as diferenças." },
-        { name: "Gemini_Generated_Image_64019d5f9ae90197 (3).png", type: "ilustracao", caption: "Uma memória a mais para guardar." },
-        { name: "Gemini_Generated_Image_b91d579160f4a209.jpeg", type: "ilustracao", caption: "Entre conversas, risadas e reencontros." },
-        { name: "Gemini_Generated_Image_b9591c2eefae1b67.png", type: "ilustracao", caption: "Que esta história continue sendo escrita." }
-      ];
-
-      const assetUrl = function (name) {
-        return "chibis%20e%20eu%20e%20ele/" + encodeURIComponent(name);
-      };
-
-      const toast = document.getElementById("toast");
-      let toastTimer = null;
-      function showToast(message) {
-        toast.textContent = message;
-        toast.classList.add("is-visible");
-        window.clearTimeout(toastTimer);
-        toastTimer = window.setTimeout(function () { toast.classList.remove("is-visible"); }, 2900);
+    const toast = document.getElementById("toast");
+    let toastTimer = 0;
+    function showToast(message) {
+      toast.textContent = message;
+      toast.classList.add("is-visible");
+      window.clearTimeout(toastTimer);
+      toastTimer = window.setTimeout(function () {
+        toast.classList.remove("is-visible");
+      }, 2900);
+    }
+    function readJSON(key, fallback) {
+      try {
+        const value = localStorage.getItem(key);
+        return value ? JSON.parse(value) : fallback;
+      } catch (error) {
+        return fallback;
       }
+    }
+    function writeJSON(key, value) {
+      try {
+        localStorage.setItem(key, JSON.stringify(value));
+        return true;
+      } catch (error) {
+        return false;
+      }
+    }
 
-      function readJSON(key, fallback) {
-        try {
-          const value = localStorage.getItem(key);
-          return value ? JSON.parse(value) : fallback;
-        } catch (error) { return fallback; }
-      }
-      function writeJSON(key, value) {
-        try { localStorage.setItem(key, JSON.stringify(value)); return true; }
-        catch (error) { return false; }
-      }
-
-      // Temas dos salões comunais: a escolha permanece salva no navegador.
-      const themeButtons = document.querySelectorAll("[data-theme-choice]");
-      function setTheme(theme) {
-        const valid = theme === "lufa-lufa" ? "lufa-lufa" : "sonserina";
-        document.documentElement.setAttribute("data-theme", valid);
-        themeButtons.forEach(function (button) {
-          button.setAttribute("aria-pressed", String(button.dataset.themeChoice === valid));
-        });
-        try { localStorage.setItem(STORAGE.theme, valid); } catch (error) {}
-        document.querySelector('meta[name="theme-color"]').setAttribute("content", valid === "sonserina" ? "#0b100e" : "#f4ecd8");
-      }
+    // Alternância de salão: as identidades de cada casa continuam distintas nos dois temas.
+    const themeButtons = document.querySelectorAll("[data-theme-choice]");
+    function setTheme(theme) {
+      const valid = theme === "lufa-lufa" ? "lufa-lufa" : "sonserina";
+      document.documentElement.setAttribute("data-theme", valid);
       themeButtons.forEach(function (button) {
-        button.addEventListener("click", function () { setTheme(button.dataset.themeChoice); });
+        button.setAttribute("aria-pressed", String(button.dataset.themeChoice === valid));
       });
-      setTheme((function () {
-        try { return localStorage.getItem(STORAGE.theme) || "sonserina"; } catch (error) { return "sonserina"; }
-      })());
-
-      // Retratos do repositório: todos os arquivos existentes são utilizados na galeria.
-      document.querySelectorAll("[data-asset]").forEach(function (image) {
-        image.src = assetUrl(image.dataset.asset);
-        image.loading = "lazy";
-        image.decoding = "async";
+      try { localStorage.setItem(STORAGE.theme, valid); } catch (error) {}
+      const themeColor = valid === "sonserina" ? "#0b100e" : "#f4ecd8";
+      document.querySelector('meta[name="theme-color"]').setAttribute("content", themeColor);
+    }
+    themeButtons.forEach(function (button) {
+      button.addEventListener("click", function () {
+        setTheme(button.dataset.themeChoice);
       });
+    });
+    setTheme((function () {
+      try { return localStorage.getItem(STORAGE.theme) || "sonserina"; }
+      catch (error) { return "sonserina"; }
+    })());
 
-      const memoryGrid = document.getElementById("memory-grid");
-      const savedCaptions = readJSON(STORAGE.captions, {});
-      assets.forEach(function (asset, index) {
-        const slotId = "memory-" + String(index + 1).padStart(2, "0");
-        const figure = document.createElement("figure");
-        figure.className = "memory-item";
-        figure.dataset.kind = asset.type;
+    // Prioriza os dois retratos principais; as fotografias restantes carregam sob demanda.
+    document.querySelectorAll("[data-asset]").forEach(function (image) {
+      image.src = assetUrl(image.dataset.asset);
+      const isHero = Boolean(image.closest(".hero"));
+      image.loading = isHero ? "eager" : "lazy";
+      image.decoding = "async";
+      if (isHero) image.setAttribute("fetchpriority", "high");
+      image.addEventListener("error", function () {
+        image.closest("button")?.classList.add("image-unavailable");
+      }, { once: true });
+    });
 
-        const button = document.createElement("button");
-        button.className = "memory-frame";
-        button.type = "button";
-        button.dataset.uploadSlot = slotId;
-        button.setAttribute("aria-label", "Trocar imagem " + (index + 1));
+    // Mural curado: três fotografias, legendas isoladas do rótulo e salvamento só de texto.
+    const memoryGrid = document.getElementById("memory-grid");
+    const savedCaptions = readJSON(STORAGE.captions, {});
+    assets.forEach(function (asset, index) {
+      const slotId = "memory-" + String(index + 1).padStart(2, "0");
+      const figure = document.createElement("figure");
+      figure.className = "memory-item";
 
-        const image = document.createElement("img");
-        image.src = assetUrl(asset.name);
-        image.alt = "Memória " + String(index + 1).padStart(2, "0");
-        image.loading = "lazy";
-        image.decoding = "async";
-        button.appendChild(image);
+      const button = document.createElement("button");
+      button.className = "memory-frame";
+      button.type = "button";
+      button.dataset.uploadSlot = slotId;
+      button.setAttribute("aria-label", "Trocar fotografia " + (index + 1));
 
-        const caption = document.createElement("figcaption");
-        caption.className = "memory-caption";
-        caption.contentEditable = "true";
-        caption.spellcheck = true;
-        caption.dataset.captionId = slotId;
-        caption.setAttribute("aria-label", "Editar legenda da memória " + (index + 1));
-        caption.textContent = savedCaptions[slotId] || asset.caption;
+      const image = document.createElement("img");
+      image.src = assetUrl(asset.name);
+      image.alt = "Fotografia da memória " + (index + 1);
+      image.loading = "lazy";
+      image.decoding = "async";
+      button.appendChild(image);
 
-        const kind = document.createElement("span");
-        kind.className = "memory-kind";
-        kind.textContent = asset.type === "fotografia" ? "Fotografia" : "Ilustração";
-        caption.appendChild(kind);
+      const caption = document.createElement("figcaption");
+      caption.className = "memory-caption";
 
-        caption.addEventListener("blur", function () {
-          const current = readJSON(STORAGE.captions, {});
-          const label = caption.childNodes[0] ? caption.childNodes[0].textContent.trim() : "";
-          current[slotId] = label;
-          if (writeJSON(STORAGE.captions, current)) showToast("Legenda guardada no arquivo.");
-          else showToast("Não foi possível guardar a legenda neste navegador.");
-        });
-
-        figure.appendChild(button);
-        figure.appendChild(caption);
-        memoryGrid.appendChild(figure);
-      });
-
-      // Filtros acessíveis do mural.
-      const filterButtons = document.querySelectorAll("[data-filter]");
-      filterButtons.forEach(function (button) {
-        button.addEventListener("click", function () {
-          const filter = button.dataset.filter;
-          filterButtons.forEach(function (item) { item.setAttribute("aria-pressed", String(item === button)); });
-          memoryGrid.querySelectorAll(".memory-item").forEach(function (item) {
-            item.hidden = filter !== "todos" && item.dataset.kind !== filter;
-          });
-        });
-      });
-
-      // Cartas colecionáveis: o verso revela um detalhe sobre Juninho.
-      document.querySelectorAll(".truth-card").forEach(function (card) {
-        card.addEventListener("click", function () {
-          const revealed = card.classList.toggle("is-revealed");
-          card.setAttribute("aria-expanded", String(revealed));
-        });
-      });
-
-      // Uploads: imagens grandes são redimensionadas e convertidas para WebP antes de salvar.
-      const picker = document.getElementById("image-picker");
-      let activeSlot = null;
-      const uploadedImages = readJSON(STORAGE.images, {});
-
-      function applyUploadedImage(slotId, source) {
-        const slot = document.querySelector('[data-upload-slot="' + slotId + '"]');
-        if (!slot) return;
-        const image = slot.querySelector("img");
-        if (image) {
-          image.src = source;
-          image.classList.add("has-upload");
+      const captionText = document.createElement("span");
+      captionText.className = "memory-caption-text";
+      captionText.contentEditable = "true";
+      captionText.spellcheck = true;
+      captionText.setAttribute("role", "textbox");
+      captionText.setAttribute("aria-multiline", "false");
+      captionText.setAttribute("aria-label", "Editar legenda da fotografia " + (index + 1));
+      captionText.textContent = Object.prototype.hasOwnProperty.call(savedCaptions, slotId)
+        ? savedCaptions[slotId]
+        : asset.caption;
+      captionText.addEventListener("keydown", function (event) {
+        if (event.key === "Enter") {
+          event.preventDefault();
+          captionText.blur();
         }
-      }
-      Object.keys(uploadedImages).forEach(function (slotId) {
-        applyUploadedImage(slotId, uploadedImages[slotId]);
+      });
+      captionText.addEventListener("blur", function () {
+        const current = readJSON(STORAGE.captions, {});
+        current[slotId] = captionText.textContent.trim().replace(/\s+/g, " ");
+        if (writeJSON(STORAGE.captions, current)) {
+          showToast("Legenda guardada no arquivo.");
+        } else {
+          showToast("Não foi possível guardar a legenda neste navegador.");
+        }
       });
 
-      document.addEventListener("click", function (event) {
-        const slot = event.target.closest("[data-upload-slot]");
-        if (!slot) return;
-        if (event.target.closest("[contenteditable='true']")) return;
-        activeSlot = slot.dataset.uploadSlot;
-        picker.value = "";
-        picker.click();
-      });
+      const kind = document.createElement("span");
+      kind.className = "memory-kind";
+      kind.textContent = "Fotografia";
+      caption.appendChild(captionText);
+      caption.appendChild(kind);
+      figure.appendChild(button);
+      figure.appendChild(caption);
+      memoryGrid.appendChild(figure);
+    });
 
-      function fileToDataURL(blob) {
-        return new Promise(function (resolve, reject) {
-          const reader = new FileReader();
-          reader.onload = function () { resolve(reader.result); };
-          reader.onerror = reject;
-          reader.readAsDataURL(blob);
-        });
+    // Cartões colecionáveis da Sonserina.
+    document.querySelectorAll(".truth-card").forEach(function (card) {
+      card.addEventListener("click", function () {
+        const revealed = card.classList.toggle("is-revealed");
+        card.setAttribute("aria-expanded", String(revealed));
+      });
+    });
+
+    // IndexedDB armazena arquivos de imagem sem consumir o pequeno espaço do localStorage.
+    const imagePicker = document.getElementById("image-picker");
+    let activeSlot = null;
+    let imageDbPromise = null;
+
+    function openImageDatabase() {
+      if (!("indexedDB" in window)) {
+        return Promise.reject(new Error("IndexedDB indisponível"));
       }
-      async function compressImage(file) {
-        let bitmap;
-        try {
-          if ("createImageBitmap" in window) {
-            bitmap = await createImageBitmap(file);
-          } else {
-            bitmap = await new Promise(function (resolve, reject) {
-              const temp = new Image();
-              const url = URL.createObjectURL(file);
-              temp.onload = function () { URL.revokeObjectURL(url); resolve(temp); };
-              temp.onerror = reject;
-              temp.src = url;
-            });
+      if (imageDbPromise) return imageDbPromise;
+      imageDbPromise = new Promise(function (resolve, reject) {
+        const request = window.indexedDB.open(MEDIA_DB, 1);
+        request.onupgradeneeded = function () {
+          const db = request.result;
+          if (!db.objectStoreNames.contains(MEDIA_STORE)) {
+            db.createObjectStore(MEDIA_STORE, { keyPath: "slotId" });
           }
-          const maxSide = 1350;
-          const scale = Math.min(1, maxSide / Math.max(bitmap.width, bitmap.height));
-          const canvas = document.createElement("canvas");
-          canvas.width = Math.max(1, Math.round(bitmap.width * scale));
-          canvas.height = Math.max(1, Math.round(bitmap.height * scale));
-          const context = canvas.getContext("2d", { alpha: false });
-          context.drawImage(bitmap, 0, 0, canvas.width, canvas.height);
-          if (bitmap.close) bitmap.close();
-          let blob = await new Promise(function (resolve) { canvas.toBlob(resolve, "image/webp", .76); });
-          if (!blob) blob = await new Promise(function (resolve) { canvas.toBlob(resolve, "image/jpeg", .78); });
-          return await fileToDataURL(blob || file);
-        } catch (error) {
-          return await fileToDataURL(file);
+        };
+        request.onsuccess = function () { resolve(request.result); };
+        request.onerror = function () { reject(request.error || new Error("Falha no IndexedDB")); };
+        request.onblocked = function () { reject(new Error("Banco de imagens bloqueado")); };
+      });
+      return imageDbPromise;
+    }
+    function dbGetAll(db) {
+      return new Promise(function (resolve, reject) {
+        const request = db.transaction(MEDIA_STORE, "readonly").objectStore(MEDIA_STORE).getAll();
+        request.onsuccess = function () { resolve(request.result || []); };
+        request.onerror = function () { reject(request.error); };
+      });
+    }
+    function dbPut(db, item) {
+      return new Promise(function (resolve, reject) {
+        const transaction = db.transaction(MEDIA_STORE, "readwrite");
+        transaction.objectStore(MEDIA_STORE).put(item);
+        transaction.oncomplete = resolve;
+        transaction.onerror = function () { reject(transaction.error); };
+        transaction.onabort = function () { reject(transaction.error || new Error("Gravação cancelada")); };
+      });
+    }
+    function findUploadSlot(slotId) {
+      return Array.from(document.querySelectorAll("[data-upload-slot]")).find(function (element) {
+        return element.dataset.uploadSlot === slotId;
+      }) || null;
+    }
+    function applyUploadedImage(slotId, source) {
+      const slot = findUploadSlot(slotId);
+      const image = slot && slot.querySelector("img");
+      if (!image) return;
+      image.src = source;
+      image.classList.add("has-upload");
+    }
+
+    async function restoreUploadedImages() {
+      const legacy = readJSON(STORAGE.legacyImages, {});
+      try {
+        const db = await openImageDatabase();
+        const stored = await dbGetAll(db);
+        const restored = new Set();
+        stored.forEach(function (item) {
+          applyUploadedImage(item.slotId, item.data);
+          restored.add(item.slotId);
+        });
+        for (const entry of Object.entries(legacy)) {
+          if (!restored.has(entry[0]) && typeof entry[1] === "string") {
+            await dbPut(db, { slotId: entry[0], data: entry[1] });
+            applyUploadedImage(entry[0], entry[1]);
+          }
         }
+        try { localStorage.removeItem(STORAGE.legacyImages); } catch (error) {}
+      } catch (error) {
+        Object.entries(legacy).forEach(function (entry) {
+          if (typeof entry[1] === "string") applyUploadedImage(entry[0], entry[1]);
+        });
       }
-      picker.addEventListener("change", async function () {
-        const file = picker.files && picker.files[0];
-        if (!file || !activeSlot) return;
-        if (!/^image\/(png|jpeg|webp)$/.test(file.type)) {
-          showToast("Escolha uma imagem PNG, JPG ou WebP.");
-          return;
+    }
+    restoreUploadedImages();
+
+    document.addEventListener("click", function (event) {
+      const slot = event.target.closest("[data-upload-slot]");
+      if (!slot || event.target.closest("[contenteditable='true']")) return;
+      activeSlot = slot.dataset.uploadSlot;
+      imagePicker.value = "";
+      imagePicker.click();
+    });
+
+    function readBlob(blob) {
+      return new Promise(function (resolve, reject) {
+        const reader = new FileReader();
+        reader.onload = function () { resolve(reader.result); };
+        reader.onerror = function () { reject(reader.error || new Error("Não foi possível ler o arquivo")); };
+        reader.readAsDataURL(blob);
+      });
+    }
+    async function compressImage(file) {
+      let bitmap = null;
+      let source = null;
+      try {
+        if ("createImageBitmap" in window) {
+          bitmap = await createImageBitmap(file);
+          source = bitmap;
+        } else {
+          source = await new Promise(function (resolve, reject) {
+            const temporaryUrl = URL.createObjectURL(file);
+            const image = new Image();
+            image.onload = function () {
+              URL.revokeObjectURL(temporaryUrl);
+              resolve(image);
+            };
+            image.onerror = function () {
+              URL.revokeObjectURL(temporaryUrl);
+              reject(new Error("Imagem inválida"));
+            };
+            image.src = temporaryUrl;
+          });
         }
-        if (file.size > 15 * 1024 * 1024) {
-          showToast("A imagem precisa ter menos de 15 MB.");
-          return;
-        }
-        showToast("Preparando imagem para o arquivo...");
-        const slotId = activeSlot;
+        const maxSide = 1100;
+        const scale = Math.min(1, maxSide / Math.max(source.width, source.height));
+        const canvas = document.createElement("canvas");
+        canvas.width = Math.max(1, Math.round(source.width * scale));
+        canvas.height = Math.max(1, Math.round(source.height * scale));
+        const context = canvas.getContext("2d", { alpha: true });
+        if (!context) throw new Error("Canvas indisponível");
+        // Alpha permanece ativo para não transformar o fundo transparente dos chibis em preto.
+        context.clearRect(0, 0, canvas.width, canvas.height);
+        context.drawImage(source, 0, 0, canvas.width, canvas.height);
+        const blob = await new Promise(function (resolve) {
+          canvas.toBlob(resolve, "image/webp", .78);
+        });
+        if (!blob) throw new Error("Falha ao comprimir imagem");
+        return await readBlob(blob);
+      } finally {
+        if (bitmap && typeof bitmap.close === "function") bitmap.close();
+      }
+    }
+
+    imagePicker.addEventListener("change", async function () {
+      const file = imagePicker.files && imagePicker.files[0];
+      if (!file || !activeSlot) return;
+      if (!/^image\/(png|jpeg|webp)$/.test(file.type)) {
+        showToast("Escolha uma imagem PNG, JPG ou WebP.");
+        return;
+      }
+      if (file.size > 15 * 1024 * 1024) {
+        showToast("A imagem precisa ter menos de 15 MB.");
+        return;
+      }
+      const slotId = activeSlot;
+      showToast("Preparando imagem para o arquivo...");
+      try {
         const data = await compressImage(file);
         applyUploadedImage(slotId, data);
-        uploadedImages[slotId] = data;
-        if (writeJSON(STORAGE.images, uploadedImages)) {
+        try {
+          const db = await openImageDatabase();
+          await dbPut(db, { slotId: slotId, data: data });
           showToast("Imagem adicionada e guardada neste navegador.");
-        } else {
-          delete uploadedImages[slotId];
-          showToast("Imagem aplicada, mas o armazenamento do navegador está cheio.");
-        }
-      });
-
-      // A carta aceita edição, mas o HTML restaurado é sanitizado antes de ser inserido.
-      const sealed = document.getElementById("letter-sealed");
-      const opened = document.getElementById("letter-opened");
-      const sealButton = document.getElementById("open-letter");
-      const letterBody = document.getElementById("letter-body");
-      const editButton = document.getElementById("edit-letter");
-      const closeButton = document.getElementById("close-letter");
-
-      function sanitizeLetter(markup) {
-        const parser = new DOMParser();
-        const doc = parser.parseFromString(markup, "text/html");
-        const allowed = new Set(["P", "BR", "EM", "STRONG", "SPAN"]);
-        function clean(node) {
-          Array.from(node.childNodes).forEach(function (child) {
-            if (child.nodeType === Node.ELEMENT_NODE) {
-              if (!allowed.has(child.tagName)) {
-                child.replaceWith(document.createTextNode(child.textContent || ""));
-              } else {
-                Array.from(child.attributes).forEach(function (attribute) {
-                  if (child.tagName !== "SPAN" || attribute.name !== "class" || attribute.value !== "signature") {
-                    child.removeAttribute(attribute.name);
-                  }
-                });
-                clean(child);
-              }
-            } else if (child.nodeType !== Node.TEXT_NODE) {
-              child.remove();
-            }
-          });
-        }
-        clean(doc.body);
-        return doc.body.innerHTML;
-      }
-      try {
-        const savedLetter = localStorage.getItem(STORAGE.letter);
-        if (savedLetter) letterBody.innerHTML = sanitizeLetter(savedLetter);
-      } catch (error) {}
-
-      sealButton.addEventListener("click", function () {
-        sealButton.classList.add("is-breaking");
-        window.setTimeout(function () {
-          sealed.hidden = true;
-          opened.hidden = false;
-          opened.classList.add("ink-reveal");
-          showToast("Selo rompido. Correspondência aberta.");
-        }, 360);
-      });
-      closeButton.addEventListener("click", function () {
-        letterBody.contentEditable = "false";
-        letterBody.removeAttribute("aria-label");
-        editButton.textContent = "Editar texto da carta";
-        opened.hidden = true;
-        sealed.hidden = false;
-        sealButton.classList.remove("is-breaking");
-      });
-      editButton.addEventListener("click", function () {
-        const editing = letterBody.contentEditable === "true";
-        if (editing) {
-          letterBody.contentEditable = "false";
-          letterBody.removeAttribute("aria-label");
-          editButton.textContent = "Editar texto da carta";
-          const cleanHTML = sanitizeLetter(letterBody.innerHTML);
-          letterBody.innerHTML = cleanHTML;
-          try {
-            localStorage.setItem(STORAGE.letter, cleanHTML);
-            showToast("Texto da carta salvo neste navegador.");
-          } catch (error) {
-            showToast("Não foi possível salvar. O armazenamento pode estar cheio.");
+        } catch (storageError) {
+          const legacy = readJSON(STORAGE.legacyImages, {});
+          legacy[slotId] = data;
+          if (writeJSON(STORAGE.legacyImages, legacy)) {
+            showToast("Imagem guardada no armazenamento local.");
+          } else {
+            showToast("Imagem aplicada, mas o navegador não tem espaço para guardá-la.");
           }
-        } else {
-          letterBody.contentEditable = "true";
-          letterBody.setAttribute("aria-label", "Texto editável da carta");
-          editButton.textContent = "Salvar edição";
-          letterBody.focus();
-          showToast("Modo de edição ativado.");
         }
-      });
-
-      // Abertura inspirada no Mapa do Maroto.
-      const mapButton = document.getElementById("open-map");
-      const curtain = document.getElementById("spell-curtain");
-      const pageShell = document.querySelector(".page-shell");
-      let mapOpening = false;
-      mapButton.addEventListener("click", function () {
-        if (mapOpening) return;
-        mapOpening = true;
-        curtain.classList.add("is-open");
-        curtain.setAttribute("aria-hidden", "false");
-        pageShell.classList.add("is-ink-revealing");
-        window.setTimeout(function () {
-          curtain.classList.remove("is-open");
-          curtain.setAttribute("aria-hidden", "true");
-          pageShell.classList.remove("is-ink-revealing");
-          document.getElementById("dupla").scrollIntoView({ behavior: "smooth", block: "start" });
-          mapOpening = false;
-        }, 2100);
-      });
-
-      // Poeira dourada leve, com densidade reduzida em telas pequenas.
-      const canvas = document.getElementById("stardust");
-      const ctx = canvas.getContext && canvas.getContext("2d");
-      const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-      if (ctx && !reducedMotion) {
-        let particles = [];
-        let frame = 0;
-        let width = 0;
-        let height = 0;
-        function resizeCanvas() {
-          const rect = canvas.getBoundingClientRect();
-          const ratio = Math.min(window.devicePixelRatio || 1, 1.25);
-          width = rect.width;
-          height = rect.height;
-          canvas.width = Math.round(width * ratio);
-          canvas.height = Math.round(height * ratio);
-          ctx.setTransform(ratio, 0, 0, ratio, 0, 0);
-          const count = width < 700 ? 17 : 34;
-          particles = Array.from({ length: count }, function () {
-            return { x: Math.random() * width, y: Math.random() * height, r: .5 + Math.random() * 1.25, a: .16 + Math.random() * .42, s: .08 + Math.random() * .2, drift: (Math.random() - .5) * .12 };
-          });
-        }
-        function animateDust() {
-          ctx.clearRect(0, 0, width, height);
-          particles.forEach(function (particle) {
-            particle.y -= particle.s;
-            particle.x += particle.drift;
-            if (particle.y < -4) { particle.y = height + 4; particle.x = Math.random() * width; }
-            if (particle.x < -4) particle.x = width + 4;
-            if (particle.x > width + 4) particle.x = -4;
-            const shimmer = particle.a * (.72 + Math.sin(frame * .018 + particle.x) * .28);
-            ctx.beginPath();
-            ctx.arc(particle.x, particle.y, particle.r, 0, Math.PI * 2);
-            ctx.fillStyle = "rgba(220,183,107," + shimmer + ")";
-            ctx.fill();
-          });
-          frame += 1;
-          window.requestAnimationFrame(animateDust);
-        }
-        resizeCanvas();
-        window.addEventListener("resize", resizeCanvas, { passive: true });
-        animateDust();
+      } catch (error) {
+        showToast("Não foi possível preparar esta imagem. Tente outro arquivo.");
       }
-    })();
-  </script>
+    });
+
+    // Sanitiza a carta e transforma blocos gerados pelo contenteditable em parágrafos seguros.
+    const sealed = document.getElementById("letter-sealed");
+    const opened = document.getElementById("letter-opened");
+    const sealButton = document.getElementById("open-letter");
+    const letterBody = document.getElementById("letter-body");
+    const editButton = document.getElementById("edit-letter");
+    const closeButton = document.getElementById("close-letter");
+
+    function sanitizeLetter(markup) {
+      const parsed = new DOMParser().parseFromString(markup, "text/html");
+      const cleanRoot = document.createElement("div");
+
+      function copyChildren(source, target) {
+        Array.from(source.childNodes).forEach(function (child) {
+          if (child.nodeType === Node.TEXT_NODE) {
+            target.appendChild(document.createTextNode(child.textContent || ""));
+            return;
+          }
+          if (child.nodeType !== Node.ELEMENT_NODE) return;
+          const tag = child.tagName;
+
+          if (tag === "BR") {
+            target.appendChild(document.createElement("br"));
+            return;
+          }
+          if (tag === "P" || tag === "DIV") {
+            if (target.tagName === "P") {
+              target.appendChild(document.createElement("br"));
+              copyChildren(child, target);
+            } else {
+              const paragraph = document.createElement("p");
+              copyChildren(child, paragraph);
+              target.appendChild(paragraph);
+            }
+            return;
+          }
+          if (tag === "EM" || tag === "I" || tag === "STRONG" || tag === "B" || tag === "SPAN") {
+            const safeTag = tag === "I" ? "em" : (tag === "B" ? "strong" : tag.toLowerCase());
+            const safeElement = document.createElement(safeTag);
+            if (tag === "SPAN" && child.classList.contains("signature")) {
+              safeElement.className = "signature";
+            }
+            copyChildren(child, safeElement);
+            target.appendChild(safeElement);
+            return;
+          }
+          // Links, estilos e elementos inesperados viram apenas conteúdo textual seguro.
+          copyChildren(child, target);
+        });
+      }
+      copyChildren(parsed.body, cleanRoot);
+      return cleanRoot.innerHTML;
+    }
+
+    function saveLetter() {
+      const cleanHTML = sanitizeLetter(letterBody.innerHTML);
+      letterBody.innerHTML = cleanHTML;
+      letterBody.contentEditable = "false";
+      letterBody.removeAttribute("aria-label");
+      editButton.textContent = "Editar texto da carta";
+      try {
+        localStorage.setItem(STORAGE.letter, cleanHTML);
+        showToast("Texto da carta salvo neste navegador.");
+      } catch (error) {
+        showToast("Não foi possível salvar o texto da carta.");
+      }
+    }
+    try {
+      const savedLetter = localStorage.getItem(STORAGE.letter);
+      if (savedLetter) letterBody.innerHTML = sanitizeLetter(savedLetter);
+    } catch (error) {}
+
+    sealButton.addEventListener("click", function () {
+      sealButton.classList.add("is-breaking");
+      window.setTimeout(function () {
+        sealed.hidden = true;
+        opened.hidden = false;
+        opened.classList.add("ink-reveal");
+        showToast("Selo rompido. Correspondência aberta.");
+      }, 360);
+    });
+    closeButton.addEventListener("click", function () {
+      if (letterBody.contentEditable === "true") saveLetter();
+      opened.hidden = true;
+      sealed.hidden = false;
+      sealButton.classList.remove("is-breaking");
+    });
+    editButton.addEventListener("click", function () {
+      if (letterBody.contentEditable === "true") {
+        saveLetter();
+      } else {
+        letterBody.contentEditable = "true";
+        letterBody.setAttribute("aria-label", "Texto editável da carta");
+        editButton.textContent = "Salvar edição";
+        letterBody.focus();
+        showToast("Modo de edição ativado.");
+      }
+    });
+
+    // O Mapa do Maroto se recolhe sozinho, sem prender o foco nem ocultar conteúdo.
+    const mapButton = document.getElementById("open-map");
+    const curtain = document.getElementById("spell-curtain");
+    const pageShell = document.querySelector(".page-shell");
+    const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    let mapOpening = false;
+    mapButton.addEventListener("click", function () {
+      if (mapOpening) return;
+      mapOpening = true;
+      curtain.classList.add("is-open");
+      curtain.setAttribute("aria-hidden", "false");
+      pageShell.classList.add("is-ink-revealing");
+      window.setTimeout(function () {
+        curtain.classList.remove("is-open");
+        curtain.setAttribute("aria-hidden", "true");
+        pageShell.classList.remove("is-ink-revealing");
+        document.getElementById("dupla").scrollIntoView({
+          behavior: reducedMotion ? "auto" : "smooth",
+          block: "start"
+        });
+        mapOpening = false;
+      }, reducedMotion ? 850 : 2100);
+    });
+
+    // Poeira mágica com pausa fora da dobra inicial e quando a aba não está visível.
+    const canvas = document.getElementById("stardust");
+    const context = canvas && canvas.getContext ? canvas.getContext("2d") : null;
+    if (context && !reducedMotion) {
+      let particles = [];
+      let width = 0;
+      let height = 0;
+      let frameId = 0;
+      let frameNumber = 0;
+      let lastFrame = 0;
+      let inView = false;
+
+      function resizeCanvas() {
+        const rect = canvas.getBoundingClientRect();
+        const ratio = Math.min(window.devicePixelRatio || 1, 1);
+        width = rect.width;
+        height = rect.height;
+        canvas.width = Math.max(1, Math.round(width * ratio));
+        canvas.height = Math.max(1, Math.round(height * ratio));
+        context.setTransform(ratio, 0, 0, ratio, 0, 0);
+        const count = width < 700 ? 12 : 24;
+        particles = Array.from({ length: count }, function () {
+          return {
+            x: Math.random() * width,
+            y: Math.random() * height,
+            radius: .45 + Math.random() * .9,
+            alpha: .14 + Math.random() * .28,
+            speed: .07 + Math.random() * .13,
+            drift: (Math.random() - .5) * .08
+          };
+        });
+      }
+      function drawFrame(timestamp) {
+        frameId = 0;
+        if (!inView || document.hidden) return;
+        if (timestamp - lastFrame < 40) {
+          frameId = window.requestAnimationFrame(drawFrame);
+          return;
+        }
+        lastFrame = timestamp;
+        context.clearRect(0, 0, width, height);
+        particles.forEach(function (particle) {
+          particle.y -= particle.speed;
+          particle.x += particle.drift;
+          if (particle.y < -3) {
+            particle.y = height + 3;
+            particle.x = Math.random() * width;
+          }
+          if (particle.x < -3) particle.x = width + 3;
+          if (particle.x > width + 3) particle.x = -3;
+          const shimmer = particle.alpha * (.78 + Math.sin(frameNumber * .025 + particle.x) * .22);
+          context.beginPath();
+          context.arc(particle.x, particle.y, particle.radius, 0, Math.PI * 2);
+          context.fillStyle = "rgba(221,190,120," + shimmer + ")";
+          context.fill();
+        });
+        frameNumber += 1;
+        frameId = window.requestAnimationFrame(drawFrame);
+      }
+      function startAnimation() {
+        if (inView && !document.hidden && !frameId) {
+          frameId = window.requestAnimationFrame(drawFrame);
+        }
+      }
+      function stopAnimation() {
+        if (frameId) window.cancelAnimationFrame(frameId);
+        frameId = 0;
+      }
+      resizeCanvas();
+      const observer = new IntersectionObserver(function (entries) {
+        inView = entries[0].isIntersecting;
+        if (inView) startAnimation();
+        else stopAnimation();
+      }, { threshold: 0.02 });
+      observer.observe(canvas);
+      document.addEventListener("visibilitychange", function () {
+        if (document.hidden) stopAnimation();
+        else startAnimation();
+      });
+      window.addEventListener("resize", resizeCanvas, { passive: true });
+    }
+  })();
+</script>
 </body>
 </html>
