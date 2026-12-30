@@ -980,7 +980,16 @@
     });
     closeMapButton.addEventListener("click", closeMap);
     document.addEventListener("keydown", function (event) {
-      if (event.key === "Escape") closeMap();
+      if (!mapCurtain.classList.contains("is-open")) return;
+      if (event.key === "Escape") {
+        closeMap();
+        return;
+      }
+      // O botão de encerramento é o único controle do mapa; mantenha o foco dentro do diálogo.
+      if (event.key === "Tab") {
+        event.preventDefault();
+        closeMapButton.focus();
+      }
     });
 
     // Gold dust pauses when the opening scene leaves the viewport.
