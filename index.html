@@ -400,36 +400,6 @@
     .drawer-column { padding-top:15px; border-top:1px solid rgba(31,30,28,.2); }
     .drawer-column h3 { margin:0 0 8px; color:#77511E; font:8px var(--font-meta); letter-spacing:.12em; text-transform:uppercase; }
     .drawer-column p { margin:0; color:#4F4D47; font:19px/1.5 var(--font-display); }
-    .access-gate {
-      position:fixed; inset:0; z-index:999; display:grid; place-items:center;
-      padding:30px; color:var(--gate-ink); background:var(--gate-bg);
-      transition:opacity .75s ease,visibility .75s ease;
-    }
-    .access-gate::before { content:""; position:absolute; inset:16px; border:1px solid var(--gate-line); pointer-events:none; }
-    .access-gate.is-unlocked { opacity:0; visibility:hidden; pointer-events:none; }
-    .gate-inner { width:min(100%,620px); padding:30px 0; text-align:center; }
-    .gate-mark {
-      display:flex; justify-content:center; align-items:center; gap:12px;
-      margin-bottom:30px; color:var(--accent-ink); font:9px var(--font-meta);
-      letter-spacing:.16em; text-transform:uppercase;
-    }
-    .gate-mark::before,.gate-mark::after { content:""; width:34px; height:1px; background:var(--silver); }
-    .gate-title { margin:0 auto 16px; font:400 clamp(43px,7vw,72px)/.95 var(--font-display); }
-    .gate-copy { max-width:37ch; margin:0 auto; color:var(--gate-muted); font-size:14px; }
-    .gate-countdown {
-      display:grid; grid-template-columns:repeat(4,1fr); gap:10px;
-      max-width:520px; margin:44px auto 25px;
-    }
-    .gate-unit { padding:18px 8px; border-top:1px solid var(--gate-line); border-bottom:1px solid var(--gate-line); }
-    .gate-number { display:block; font:400 clamp(30px,5vw,43px)/1 var(--font-display); font-variant-numeric:tabular-nums; }
-    .gate-label { display:block; margin-top:9px; color:var(--gate-muted); font:8px var(--font-meta); letter-spacing:.12em; text-transform:uppercase; }
-    .gate-date { color:var(--gate-muted); font:9px var(--font-meta); letter-spacing:.12em; text-transform:uppercase; }
-    .gate-footer { margin:30px 0 0; color:var(--gate-muted); font:italic 19px var(--font-display); }
-    body.is-access-locked { overflow:hidden; }
-    body.is-access-locked > .skip-link,
-    body.is-access-locked > .site-header,
-    body.is-access-locked > .page-shell,
-    body.is-access-locked > .story-overlay { visibility:hidden; pointer-events:none; }
     @keyframes reveal { from { opacity:0; transform:translateY(8px); } to { opacity:1; transform:translateY(0); } }
 
     @media (max-width: 980px) {
@@ -516,24 +486,9 @@
     }
   </style>
 </head>
-<body class="is-access-locked">
+<body>
   <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
 
-  <section class="access-gate" id="access-gate" aria-labelledby="gate-title">
-    <div class="gate-inner">
-      <p class="gate-mark">Uma surpresa preparada com carinho</p>
-      <h1 class="gate-title" id="gate-title">Um presente para você, Juninho.</h1>
-      <p class="gate-copy">Ainda não é hora de abrir. Esta página estará disponível no momento combinado.</p>
-      <div class="gate-countdown" aria-label="Contagem regressiva para a abertura">
-        <div class="gate-unit"><span class="gate-number" id="gate-days">00</span><span class="gate-label">Dias</span></div>
-        <div class="gate-unit"><span class="gate-number" id="gate-hours">00</span><span class="gate-label">Horas</span></div>
-        <div class="gate-unit"><span class="gate-number" id="gate-minutes">00</span><span class="gate-label">Minutos</span></div>
-        <div class="gate-unit"><span class="gate-number" id="gate-seconds">00</span><span class="gate-label">Segundos</span></div>
-      </div>
-      <p class="gate-date">30 de dezembro de 2026 · 17h · Horário de Alagoas</p>
-      <p class="gate-footer">Feito especialmente para você.</p>
-    </div>
-  </section>
 
   <header class="site-header">
     <div class="header-inner">
@@ -787,46 +742,6 @@
   <script>
     (function () {
       "use strict";
-
-      // Liberação programada mantida: 30/12/2026 às 17h no horário de Alagoas.
-      const gate = document.getElementById("access-gate");
-      const releaseAt = new Date("2026-12-30T17:00:00-03:00").getTime();
-      const fields = {
-        days: document.getElementById("gate-days"),
-        hours: document.getElementById("gate-hours"),
-        minutes: document.getElementById("gate-minutes"),
-        seconds: document.getElementById("gate-seconds")
-      };
-      let countdownTimer = null;
-
-      function unlockGift() {
-        if (!document.body.classList.contains("is-access-locked")) return;
-        if (countdownTimer !== null) window.clearInterval(countdownTimer);
-        document.body.classList.remove("is-access-locked");
-        gate.classList.add("is-unlocked");
-        window.setTimeout(function () { gate.hidden = true; }, 800);
-      }
-      function updateCountdown() {
-        const remaining = releaseAt - Date.now();
-        if (remaining <= 0) {
-          unlockGift();
-          return;
-        }
-        const total = Math.floor(remaining / 1000);
-        const values = {
-          days: Math.floor(total / 86400),
-          hours: Math.floor((total % 86400) / 3600),
-          minutes: Math.floor((total % 3600) / 60),
-          seconds: total % 60
-        };
-        Object.keys(values).forEach(function (key) {
-          fields[key].textContent = String(values[key]).padStart(2, "0");
-        });
-      }
-      updateCountdown();
-      if (document.body.classList.contains("is-access-locked")) {
-        countdownTimer = window.setInterval(updateCountdown, 1000);
-      }
 
       // Theme switch: the editorial colors remain restrained in both atmospheres.
       const modeButtons = document.querySelectorAll("[data-mode]");
