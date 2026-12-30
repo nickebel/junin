@@ -687,9 +687,176 @@
       .memory-caption { font-size:18px; }
     }
 
+  
+    /* Tela de espera para a liberação programada do presente. */
+    body.is-access-locked { overflow: hidden; }
+    body.is-access-locked > .skip-link,
+    body.is-access-locked > .site-header,
+    body.is-access-locked > .page-shell,
+    body.is-access-locked > #spell-curtain,
+    body.is-access-locked > #toast {
+      visibility: hidden;
+      pointer-events: none;
+    }
+    #access-gate {
+      position: fixed;
+      inset: 0;
+      z-index: 9999;
+      display: grid;
+      place-items: center;
+      min-height: 100svh;
+      padding: clamp(24px, 6vw, 64px);
+      overflow-y: auto;
+      color: #f1eadb;
+      text-align: center;
+      background:
+        radial-gradient(ellipse at 50% 8%, rgba(187,155,99,.12), transparent 48%),
+        linear-gradient(145deg, #171b18 0%, #0d100e 54%, #181b17 100%);
+      opacity: 1;
+      visibility: visible;
+      transition: opacity .8s ease, visibility .8s ease;
+    }
+    #access-gate::before {
+      content: "";
+      position: absolute;
+      inset: 16px;
+      border: 1px solid rgba(213,190,145,.32);
+      pointer-events: none;
+    }
+    #access-gate::after {
+      content: "";
+      position: absolute;
+      inset: 23px;
+      border: 1px solid rgba(213,190,145,.12);
+      pointer-events: none;
+    }
+    #access-gate.is-unlocked {
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+    }
+    .gate-content {
+      position: relative;
+      z-index: 1;
+      width: min(100%, 640px);
+      margin: auto;
+      padding: 40px 0;
+    }
+    .gate-kicker {
+      margin: 0 0 22px;
+      color: #cbb68e;
+      font: 10px/1.5 var(--font-title);
+      letter-spacing: .24em;
+      text-transform: uppercase;
+    }
+    .gate-rule {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 13px;
+      margin: 0 auto 28px;
+      color: #c7a66d;
+    }
+    .gate-rule::before, .gate-rule::after {
+      content: "";
+      width: min(18vw, 88px);
+      height: 1px;
+      background: linear-gradient(90deg, transparent, rgba(199,166,109,.7));
+    }
+    .gate-rule::after { transform: scaleX(-1); }
+    .gate-rule span {
+      width: 7px;
+      height: 7px;
+      border: 1px solid currentColor;
+      transform: rotate(45deg);
+    }
+    .gate-title {
+      max-width: 580px;
+      margin: 0 auto 17px;
+      color: #f2eadb;
+      font: 500 clamp(32px, 6vw, 53px)/1.15 var(--font-title);
+      letter-spacing: -.025em;
+      text-wrap: balance;
+    }
+    .gate-description {
+      max-width: 38ch;
+      margin: 0 auto;
+      color: #c7c0b2;
+      font: 400 clamp(19px, 2.7vw, 23px)/1.5 var(--font-body);
+    }
+    .gate-countdown {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0,1fr));
+      gap: clamp(8px, 2vw, 18px);
+      max-width: 540px;
+      margin: 42px auto 28px;
+    }
+    .gate-unit {
+      min-width: 0;
+      padding: 17px 8px 15px;
+      border-top: 1px solid rgba(199,166,109,.48);
+      border-bottom: 1px solid rgba(199,166,109,.22);
+      background: rgba(255,255,255,.025);
+    }
+    .gate-number {
+      display: block;
+      color: #f1dfb8;
+      font: 500 clamp(27px, 5vw, 42px)/1.1 var(--font-title);
+      font-variant-numeric: tabular-nums;
+    }
+    .gate-label {
+      display: block;
+      margin-top: 9px;
+      color: #bdb4a4;
+      font: 9px/1.4 var(--font-title);
+      letter-spacing: .13em;
+      text-transform: uppercase;
+    }
+    .gate-date {
+      margin: 0;
+      color: #d7c9ad;
+      font: 12px/1.7 var(--font-title);
+      letter-spacing: .1em;
+      text-transform: uppercase;
+    }
+    .gate-footer {
+      margin: 34px 0 0;
+      color: #958c7e;
+      font: italic 17px/1.5 var(--font-body);
+    }
+    @media (max-width: 420px) {
+      #access-gate { padding: 28px 23px; }
+      #access-gate::before { inset: 10px; }
+      #access-gate::after { inset: 16px; }
+      .gate-countdown { gap: 6px; margin-top: 32px; }
+      .gate-unit { padding: 14px 3px 12px; }
+      .gate-label { font-size: 8px; letter-spacing: .08em; }
+      .gate-date { font-size: 10px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      #access-gate { transition: none; }
+    }
+
   </style>
 </head>
-<body>
+<body class="is-access-locked">
+  <section id="access-gate" aria-labelledby="gate-title">
+    <div class="gate-content">
+      <p class="gate-kicker">Uma surpresa preparada com carinho</p>
+      <div class="gate-rule" aria-hidden="true"><span></span></div>
+      <h1 class="gate-title" id="gate-title">Um presente para você, Juninho.</h1>
+      <p class="gate-description">Ainda não é hora de abrir. Esta página estará disponível no momento combinado.</p>
+      <div class="gate-countdown" aria-label="Contagem regressiva para a abertura">
+        <div class="gate-unit"><span class="gate-number" id="gate-days">00</span><span class="gate-label">Dias</span></div>
+        <div class="gate-unit"><span class="gate-number" id="gate-hours">00</span><span class="gate-label">Horas</span></div>
+        <div class="gate-unit"><span class="gate-number" id="gate-minutes">00</span><span class="gate-label">Minutos</span></div>
+        <div class="gate-unit"><span class="gate-number" id="gate-seconds">00</span><span class="gate-label">Segundos</span></div>
+      </div>
+      <p class="gate-date">30 de dezembro de 2026 · 17h · Horário de Alagoas</p>
+      <p class="gate-footer">Feito especialmente para você.</p>
+    </div>
+  </section>
+
   <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
   <header class="site-header">
     <div class="header-inner">
@@ -913,6 +1080,54 @@
   <script>
   (function () {
     "use strict";
+
+    // Liberação automática: 30/12/2026 às 17h no fuso de Alagoas (UTC−03:00).
+    const accessGate = document.getElementById("access-gate");
+    const releaseAt = new Date("2026-12-30T17:00:00-03:00").getTime();
+    const countdownFields = {
+      days: document.getElementById("gate-days"),
+      hours: document.getElementById("gate-hours"),
+      minutes: document.getElementById("gate-minutes"),
+      seconds: document.getElementById("gate-seconds")
+    };
+    let countdownInterval = null;
+
+    function unlockGift() {
+      if (!document.body.classList.contains("is-access-locked")) return;
+      if (countdownInterval !== null) window.clearInterval(countdownInterval);
+      Object.keys(countdownFields).forEach(function (key) {
+        countdownFields[key].textContent = "00";
+      });
+      document.body.classList.remove("is-access-locked");
+      accessGate.classList.add("is-unlocked");
+      window.setTimeout(function () {
+        accessGate.hidden = true;
+      }, 850);
+    }
+
+    function updateCountdown() {
+      const remaining = releaseAt - Date.now();
+      if (remaining <= 0) {
+        unlockGift();
+        return;
+      }
+      const totalSeconds = Math.floor(remaining / 1000);
+      const values = {
+        days: Math.floor(totalSeconds / 86400),
+        hours: Math.floor((totalSeconds % 86400) / 3600),
+        minutes: Math.floor((totalSeconds % 3600) / 60),
+        seconds: totalSeconds % 60
+      };
+      Object.keys(values).forEach(function (key) {
+        countdownFields[key].textContent = String(values[key]).padStart(2, "0");
+      });
+    }
+
+    updateCountdown();
+    if (document.body.classList.contains("is-access-locked")) {
+      countdownInterval = window.setInterval(updateCountdown, 1000);
+    }
+
     const THEME_KEY = "junin_archive_theme_v2";
     const themeButtons = document.querySelectorAll("[data-theme-choice]");
     const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
